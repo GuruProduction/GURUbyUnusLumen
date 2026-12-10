@@ -1,0 +1,180 @@
+{
+  "source_snapshot": "f8da3932d52933b0ea5943205198ed1812a5bd05",
+  "kind": "device_domain_inventory",
+  "batch": 1,
+  "domains": [
+    {
+      "domain": "AccountsCalendarDomainModule",
+      "toolset": null,
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AccountsCalendarDomainTools.kt",
+      "sha": "25ee4764bf1bd1ffead80b8faa85bbd800045e3e",
+      "definition_count": 3,
+      "names": [
+        "calendarRead",
+        "calendarWrite",
+        "accountsManage"
+      ],
+      "executors": [
+        "AccountsCalendarDomainExecutor"
+      ]
+    },
+    {
+      "domain": "AlarmsMiscDomainModule",
+      "toolset": null,
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AlarmsMiscDomainTools.kt",
+      "sha": "9aa09f3eb357eceffce0fddb638279de7bc4afb6",
+      "definition_count": 3,
+      "names": [
+        "setSystemAlarm",
+        "automationStatus",
+        "bootReceiverState"
+      ],
+      "executors": [
+        "AlarmsMiscDomainExecutor"
+      ]
+    },
+    {
+      "domain": "BrainBackupDomainModule",
+      "toolset": null,
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/backup/BrainBackupDomainTools.kt",
+      "sha": "c4d17dc9fadeb44d707796abad5c38e3e2b6259b",
+      "definition_count": 4,
+      "names": [
+        "brainSnapshotCreate",
+        "brainSnapshotVerify",
+        "brainSnapshotRestore",
+        "brainSnapshotList"
+      ],
+      "executors": [
+        "BrainBackupDomainExecutor"
+      ]
+    },
+    {
+      "domain": "PromptRowDomainModule",
+      "toolset": null,
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/prompt/PromptRowDomainTools.kt",
+      "sha": "5b1eabb46618e5a7a341c1486ee2a9b2005f5aab",
+      "definition_count": 5,
+      "names": [
+        "listPromptRows",
+        "getPromptRow",
+        "updatePromptRow",
+        "resetPromptOverride",
+        "listAssemblingPrompts"
+      ],
+      "executors": [
+        "PromptRowDomainExecutor"
+      ]
+    },
+    {
+      "domain": "AppUsageNotifyDomainModule",
+      "toolset": null,
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AppUsageNotifyDomainTools.kt",
+      "sha": "4da5300a89bff3aab959a5946e839d9c05afba49",
+      "definition_count": 3,
+      "names": [
+        "appUsage",
+        "notify",
+        "dndControl"
+      ],
+      "executors": [
+        "AppUsageNotifyDomainExecutor"
+      ]
+    },
+    {
+      "domain": "AppsManagementDomainModule",
+      "toolset": null,
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AppsManagementDomainTools.kt",
+      "sha": "0e5377bf490696593d50d4a4cf71f4ddade3d281",
+      "definition_count": 9,
+      "names": [
+        "appSizes",
+        "forceStopApp",
+        "killBackgroundApp",
+        "clearAppCache",
+        "startAnyActivity",
+        "reorderTasks",
+        "requestInstallApp",
+        "requestUninstallApp",
+        "launchFromBackground"
+      ],
+      "executors": [
+        "AppsManagementDomainExecutor"
+      ]
+    },
+    {
+      "domain": "BluetoothDomainModule",
+      "toolset": null,
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/BluetoothDomainTools.kt",
+      "sha": "d6cff655ee6a8c83a2abdc08da96d9c914e308be",
+      "definition_count": 5,
+      "names": [
+        "bleScan",
+        "bluetoothPair",
+        "bluetoothUnpair",
+        "bluetoothAdvertise",
+        "bluetoothAdapter"
+      ],
+      "executors": [
+        "BluetoothDomainExecutor"
+      ]
+    },
+    {
+      "domain": "CallLogContactsDomainModule",
+      "toolset": null,
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/CallLogContactsDomainTools.kt",
+      "sha": "956384d9c67963a16362a890a37a343a068c044b",
+      "definition_count": 8,
+      "names": [
+        "callLogRead",
+        "callLogWrite",
+        "contactsList",
+        "contactCreate",
+        "contactsUpdate",
+        "contactsDelete",
+        "contactPhoto",
+        "accountsList"
+      ],
+      "executors": [
+        "CallLogContactsDomainExecutor"
+      ]
+    },
+    {
+      "domain": "CameraAudioDomainModule",
+      "toolset": null,
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/CameraAudioDomainTools.kt",
+      "sha": "44bdc3bdfe76099132d0562f00c72a8eb6c0f6ac",
+      "definition_count": 5,
+      "names": [
+        "cameraVideo",
+        "cameraTorch",
+        "audioRoute",
+        "listenStart",
+        "listenStop"
+      ],
+      "executors": [
+        "CameraAudioDomainExecutor"
+      ]
+    },
+    {
+      "domain": "DevicePowerIntrospectDomainModule",
+      "toolset": null,
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/DevicePowerIntrospectDomainTools.kt",
+      "sha": "3657f58b88ba8db45273e9c6b61e6e3ecb217704",
+      "definition_count": 8,
+      "names": [
+        "powerControl",
+        "batteryDetail",
+        "readLogs",
+        "systemDump",
+        "factoryReset",
+        "deviceReboot",
+        "deviceShutdown",
+        "processLimit"
+      ],
+      "executors": [
+        "DevicePowerIntrospectDomainExecutor"
+      ]
+    }
+  ]
+}
