@@ -1,0 +1,154 @@
+{
+  "source_snapshot": "f8da3932d52933b0ea5943205198ed1812a5bd05",
+  "kind": "static_toolset_inventory",
+  "batch": 7,
+  "sets": [
+    {
+      "set": "ThoughtToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/ThoughtToolDefinitions.kt",
+      "sha": "77c9f4617fec68dd79cb162953df063056a73947",
+      "definition_count": 10,
+      "names": [
+        "createThoughtCycle",
+        "listThoughtCycles",
+        "getThoughtCycle",
+        "executeThoughtCycle",
+        "deleteThoughtCycle",
+        "enableThoughtCycle",
+        "disableThoughtCycle",
+        "getInsights",
+        "acknowledgeInsight",
+        "dismissInsight"
+      ],
+      "executor": "ThoughtToolExecutor"
+    },
+    {
+      "set": "EnvironmentToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/EnvironmentToolDefinitions.kt",
+      "sha": "598f507115473502022b9b42c622f7bb88867572",
+      "definition_count": 10,
+      "names": [
+        "mdnsDiscover",
+        "mdnsListDevices",
+        "mdnsStopDiscovery",
+        "ssdpDiscover",
+        "ssdpListDevices",
+        "ssdpStopDiscovery",
+        "arpScan",
+        "wifiScan",
+        "bluetoothScan",
+        "tcpConnect"
+      ],
+      "executor": "EnvironmentToolExecutor"
+    },
+    {
+      "set": "CalendarToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/CalendarToolDefinitions.kt",
+      "sha": "80a774b9d61cfbc1f519d471ab0e9224e8141ba8",
+      "definition_count": 9,
+      "names": [
+        "getEventsWithinRange",
+        "searchEventsByNameWithinRange",
+        "createEvent",
+        "createEvents",
+        "getAllCalendars",
+        "updateEvent",
+        "deleteEvent",
+        "getEventById",
+        "getMonthEvents"
+      ],
+      "executor": "CalendarToolExecutor"
+    },
+    {
+      "set": "VoiceToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/VoiceToolDefinitions.kt",
+      "sha": "682422723890a0411e2d3e9b38005342c352c5d2",
+      "definition_count": 9,
+      "names": [
+        "transcribeAudio",
+        "transcribeSpeech",
+        "hearAudio",
+        "ttsSpeak",
+        "ttsStop",
+        "ttsVoices",
+        "audioConvert",
+        "audioTrim",
+        "audioInfo"
+      ],
+      "executor": "VoiceToolExecutor"
+    },
+    {
+      "set": "TermuxToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/TermuxToolDefinitions.kt",
+      "sha": "4ad578bccd4ccd72a37af8610ba2255cfb5ee4fd",
+      "definition_count": 6,
+      "names": [
+        "termuxInit",
+        "termuxExec",
+        "termuxInstall",
+        "termuxStatus",
+        "termuxHasCommand",
+        "termuxDiagnose"
+      ],
+      "executor": "TermuxToolExecutor"
+    },
+    {
+      "set": "AppManagementToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/AppManagementToolDefinitions.kt",
+      "sha": "9e60aa27df7fff6a10e68dd7ccb3802758333128",
+      "definition_count": 6,
+      "names": [
+        "listInstalledApps",
+        "launchApp",
+        "uninstallApp",
+        "installApk",
+        "forceStopApp",
+        "clearAppData"
+      ],
+      "executor": "AppManagementToolExecutor"
+    },
+    {
+      "set": "SoundToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SoundToolDefinitions.kt",
+      "sha": "e281f230b95e14406b4072235d6a3393e4708aee",
+      "definition_count": 12,
+      "names": [
+        "getVolume",
+        "setVolume",
+        "adjustVolume",
+        "getRingerMode",
+        "setRingerMode",
+        "speakText",
+        "stopSpeaking",
+        "vibrate",
+        "playRingtone",
+        "playSoundFile",
+        "stopSound",
+        "getAudioInfo"
+      ],
+      "executor": "SoundToolExecutor"
+    },
+    {
+      "set": "ShellToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/ShellToolDefinitions.kt",
+      "sha": "324365f2c43b23a91679e57b2213930ac783b675",
+      "definition_count": 13,
+      "names": [
+        "executeShellCommand",
+        "readFile",
+        "writeFile",
+        "listDirectory",
+        "getDeviceInfo",
+        "pairAdbDevice",
+        "checkAccessibilityStatus",
+        "getBusyboxHelp",
+        "busyboxExec",
+        "executePythonScript",
+        "checkFileSystemAccess",
+        "requestAllFilesAccess",
+        "adbExec"
+      ],
+      "executor": "ShellToolExecutor"
+    }
+  ]
+}
