@@ -1,0 +1,103 @@
+{
+  "source_snapshot": "f8da3932d52933b0ea5943205198ed1812a5bd05",
+  "kind": "static_toolset_inventory",
+  "batch": 2,
+  "sets": [
+    {
+      "set": "ClipboardToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/ClipboardToolDefinitions.kt",
+      "sha": "f1e91431a7b00f3c7e12a9d29d97ba329f9ba4d2",
+      "definition_count": 3,
+      "names": [
+        "getClipboard",
+        "setClipboard",
+        "clearClipboard"
+      ],
+      "executor": "ClipboardToolExecutor"
+    },
+    {
+      "set": "FileToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/FileToolDefinitions.kt",
+      "sha": "0d39c89a4771f6287072c7e92fa1464d58b3c923",
+      "definition_count": 3,
+      "names": [
+        "searchFiles",
+        "searchInFiles",
+        "editFile"
+      ],
+      "executor": "FileToolExecutor"
+    },
+    {
+      "set": "WebToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/WebToolDefinitions.kt",
+      "sha": "2de1df5677d6067d867e25464249c6cd2ce567b6",
+      "definition_count": 3,
+      "names": [
+        "webSearch",
+        "webFetch",
+        "webSummarize"
+      ],
+      "executor": "WebToolExecutor"
+    },
+    {
+      "set": "CommunicationToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/CommunicationToolDefinitions.kt",
+      "sha": "d5cd68410bd54ed783b671d5c7f1f91cdfc63be2",
+      "definition_count": 3,
+      "names": [
+        "askUser",
+        "sendNotification",
+        "setReminder"
+      ],
+      "executor": "CommunicationToolExecutor"
+    },
+    {
+      "set": "WidgetToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/WidgetToolDefinitions.kt",
+      "sha": "20585d5b227abdb179033856367b500f567d00ce",
+      "definition_count": 3,
+      "names": [
+        "createShortcut",
+        "listShortcuts",
+        "removeShortcut"
+      ],
+      "executor": "WidgetToolExecutor"
+    },
+    {
+      "set": "AlarmToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/AlarmToolDefinitions.kt",
+      "sha": "3a80141d8fe6d379dd9f19b425a5410735b20b21",
+      "definition_count": 3,
+      "names": [
+        "createAlarm",
+        "deleteAlarm",
+        "getAllAlarms"
+      ],
+      "executor": "AlarmToolExecutor"
+    },
+    {
+      "set": "SettingsToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SettingsToolDefinitions.kt",
+      "sha": "00b11b877459abe5b5721f6a095170c4f4a7624a",
+      "definition_count": 3,
+      "names": [
+        "getPreference",
+        "savePreference",
+        "getAllPreferences"
+      ],
+      "executor": "SettingsToolExecutor"
+    },
+    {
+      "set": "IntentToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/IntentToolDefinitions.kt",
+      "sha": "4767b857ce8fd41cf6faef45a4cd594b83cdfabb",
+      "definition_count": 3,
+      "names": [
+        "sendIntent",
+        "sendBroadcast",
+        "queryIntentActivities"
+      ],
+      "executor": "IntentToolExecutor"
+    }
+  ]
+}
