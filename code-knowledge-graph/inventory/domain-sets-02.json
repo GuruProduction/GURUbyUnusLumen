@@ -1,0 +1,170 @@
+{
+  "source_snapshot": "f8da3932d52933b0ea5943205198ed1812a5bd05",
+  "kind": "device_domain_inventory",
+  "batch": 2,
+  "registrations": [
+    {
+      "declared_objects": [
+        "DiagnosticsDomainModule"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/diagnostics/DiagnosticsDomainTools.kt",
+      "sha": "b9a81b3e7b84d0827cfbc079b3a50adaee0aafb9",
+      "definition_count": 2,
+      "names": [
+        "diagnosticMode",
+        "factoryTest"
+      ],
+      "executors": [
+        "DiagnosticsDomainExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "SmartHomeDomainModule"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/smart/SmartHomeDomainModule.kt",
+      "sha": "b71b421204ec2ce906a1ab6a754af8647097f510",
+      "definition_count": 0,
+      "names": [],
+      "executors": []
+    },
+    {
+      "declared_objects": [
+        "FabricToolDefinitions"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/FabricTools.kt",
+      "sha": "8c78e5f5254e3ed7dc6b83876e61f35e75ac8fb2",
+      "definition_count": 5,
+      "names": [
+        "smartDevices",
+        "smartControl",
+        "smartState",
+        "smartScene",
+        "smartCommission"
+      ],
+      "executors": [
+        "FabricToolExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "IrToolDefinitions",
+        "IrDomainModule"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/ir/IrTools.kt",
+      "sha": "7225981d7372f319f6473126a4a807dfa0645c29",
+      "definition_count": 3,
+      "names": [
+        "irDevices",
+        "irLearn",
+        "irImport"
+      ],
+      "executors": [
+        "IrToolExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "TvToolDefinitions",
+        "TvDomainModule"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/tv/TvTools.kt",
+      "sha": "28e2a3e4c4c7fe99edc34015dcab54f29cc9e43d",
+      "definition_count": 4,
+      "names": [
+        "tvDiscover",
+        "tvPress",
+        "tvLaunch",
+        "tvType"
+      ],
+      "executors": [
+        "TvToolExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "NetworkWifiDomainModule"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/NetworkWifiDomainTools.kt",
+      "sha": "54c2c8bd5ad0bb24a50d24371d7b63aaec564da1",
+      "definition_count": 8,
+      "names": [
+        "networkState",
+        "wifiInfo",
+        "wifiSetEnabled",
+        "networkSetEnabled",
+        "wifiNearby",
+        "vpnControl",
+        "ipsecTunnels",
+        "multicastLock"
+      ],
+      "executors": [
+        "NetworkWifiDomainExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "NfcMediaDomainModule"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/NfcMediaDomainTools.kt",
+      "sha": "b6183aea981b0cc856ceadd0b98b1290430451ed",
+      "definition_count": 4,
+      "names": [
+        "mediaLibrary",
+        "nfcRead",
+        "nfcWrite",
+        "nfcTransactions"
+      ],
+      "executors": [
+        "NfcMediaDomainExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "NotificationDomainModule"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/notification/NotificationDomainTools.kt",
+      "sha": "cc12476c3527455a2e34796e23e30379a645f2c7",
+      "definition_count": 4,
+      "names": [
+        "notificationStream",
+        "notificationWait",
+        "notificationDismiss",
+        "notificationAction"
+      ],
+      "executors": [
+        "NotificationDomainExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "AccountCredentialsDomainModule"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AccountCredentialsDomainTools.kt",
+      "sha": "fd3d7070e506113804a8be2c3955543cd46bd1a1",
+      "definition_count": 1,
+      "names": [
+        "accountToken"
+      ],
+      "executors": [
+        "AccountCredentialsDomainExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "PermissionDomainModule"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/PermissionDomainTools.kt",
+      "sha": "4eb992e33d923c9427ffe83810c5abb197962aea",
+      "definition_count": 3,
+      "names": [
+        "permissionStatus",
+        "permissionRequest",
+        "permissionRoute"
+      ],
+      "executors": [
+        "PermissionDomainExecutor"
+      ]
+    }
+  ]
+}
