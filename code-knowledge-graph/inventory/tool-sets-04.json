@@ -1,0 +1,121 @@
+{
+  "source_snapshot": "f8da3932d52933b0ea5943205198ed1812a5bd05",
+  "kind": "static_toolset_inventory",
+  "batch": 4,
+  "sets": [
+    {
+      "set": "KeyboardToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/KeyboardToolDefinitions.kt",
+      "sha": "663f2f1364a6ccc87ebcb72bb6c360f62e98eaf0",
+      "definition_count": 4,
+      "names": [
+        "keyboardTypeText",
+        "keyboardPressKey",
+        "keyboardPressKeyCombo",
+        "keyboardHideKeyboard"
+      ],
+      "executor": "KeyboardToolExecutor"
+    },
+    {
+      "set": "CameraToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/CameraToolDefinitions.kt",
+      "sha": "e6ea1962418d8127e0b46bed35ad0049ce2c64fd",
+      "definition_count": 4,
+      "names": [
+        "cameraList",
+        "cameraSnapshot",
+        "cameraRecord",
+        "cameraMotionDetect"
+      ],
+      "executor": "CameraToolExecutor"
+    },
+    {
+      "set": "SystemToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SystemToolDefinitions.kt",
+      "sha": "a465634f285ab2a60559487a30424cf5cf6a3b76",
+      "definition_count": 4,
+      "names": [
+        "healthCheck",
+        "deviceInfo",
+        "sessionLogsSearch",
+        "sessionLogsExport"
+      ],
+      "executor": "SystemToolExecutor"
+    },
+    {
+      "set": "NotificationToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/NotificationToolDefinitions.kt",
+      "sha": "d24948c1c74c6469b131a52cc7cb82e7b175c516",
+      "definition_count": 4,
+      "names": [
+        "getActiveNotifications",
+        "getNotification",
+        "dismissNotification",
+        "dismissAllNotifications"
+      ],
+      "executor": "NotificationToolExecutor"
+    },
+    {
+      "set": "JournalToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/JournalToolDefinitions.kt",
+      "sha": "a3800bd9dfeb847700d896c43a43ec85d8228e78",
+      "definition_count": 6,
+      "names": [
+        "createJournalEntry",
+        "searchJournalEntries",
+        "getJournalEntry",
+        "updateJournalEntry",
+        "deleteJournalEntry",
+        "getAllJournalEntries"
+      ],
+      "executor": "JournalToolExecutor"
+    },
+    {
+      "set": "BookmarkToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/BookmarkToolDefinitions.kt",
+      "sha": "c31f396045466f9bd4302b09e2bafd06f6ecb9c0",
+      "definition_count": 6,
+      "names": [
+        "createBookmark",
+        "searchBookmarks",
+        "updateBookmark",
+        "deleteBookmark",
+        "getAllBookmarks",
+        "getBookmark"
+      ],
+      "executor": "BookmarkToolExecutor"
+    },
+    {
+      "set": "JobToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/JobToolDefinitions.kt",
+      "sha": "70eba0b88dd507a9787619480783bbfbbbc52861",
+      "definition_count": 7,
+      "names": [
+        "createJob",
+        "listJobs",
+        "getJob",
+        "deleteJob",
+        "enableJob",
+        "disableJob",
+        "runJob"
+      ],
+      "executor": "JobToolExecutor"
+    },
+    {
+      "set": "TaskToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/TaskToolDefinitions.kt",
+      "sha": "dc423ffa2fc7405fa382e6768738784b11eda873",
+      "definition_count": 7,
+      "names": [
+        "searchTasks",
+        "createTask",
+        "updateTaskCompleted",
+        "createMultipleTasks",
+        "deleteTask",
+        "updateTask",
+        "getAllTasks"
+      ],
+      "executor": "TaskToolExecutor"
+    }
+  ]
+}
