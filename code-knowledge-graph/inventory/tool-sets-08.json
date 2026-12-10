@@ -1,0 +1,178 @@
+{
+  "source_snapshot": "f8da3932d52933b0ea5943205198ed1812a5bd05",
+  "kind": "static_toolset_inventory",
+  "batch": 8,
+  "sets": [
+    {
+      "set": "ReverseEngineeringToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/ReverseEngineeringToolDefinitions.kt",
+      "sha": "770143fffabdd7d4097ee7e23f366c8cdb8ba29d",
+      "definition_count": 12,
+      "names": [
+        "listInstalledPackages",
+        "pmDump",
+        "pullApk",
+        "listApkContents",
+        "extractApk",
+        "readManifest",
+        "extractDex",
+        "extractNativeLibs",
+        "extractResources",
+        "decompileApk",
+        "modApk",
+        "signApk"
+      ],
+      "executor": "ReverseEngineeringToolExecutor"
+    },
+    {
+      "set": "LocationToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/LocationToolDefinitions.kt",
+      "sha": "cdbe939365a0766281b3e506cf3341d41524dec0",
+      "definition_count": 3,
+      "names": [
+        "getCurrentLocation",
+        "geocode",
+        "reverseGeocode"
+      ],
+      "executor": "LocationToolExecutor"
+    },
+    {
+      "set": "CommunicationPlusToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/CommunicationPlusToolDefinitions.kt",
+      "sha": "53cee5012e27aac20b32ef916f1c1f36bb4239d2",
+      "definition_count": 14,
+      "names": [
+        "discordSend",
+        "discordRead",
+        "discordReact",
+        "slackSend",
+        "slackRead",
+        "slackPin",
+        "whatsappSend",
+        "whatsappSearch",
+        "xPost",
+        "xReply",
+        "xDm",
+        "xSearch",
+        "voiceCallStart",
+        "voiceCallStatus"
+      ],
+      "executor": "CommunicationPlusToolExecutor"
+    },
+    {
+      "set": "WebServicesToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/WebServicesToolDefinitions.kt",
+      "sha": "0118421bfdbbeece08002d20ad32760805682365",
+      "definition_count": 11,
+      "names": [
+        "weatherCurrent",
+        "weatherForecast",
+        "weatherAlert",
+        "placesSearch",
+        "placesDetails",
+        "rssFetch",
+        "blogWatch",
+        "urlShorten",
+        "urlExpand",
+        "qrGenerate",
+        "qrScan"
+      ],
+      "executor": "WebServicesToolExecutor"
+    },
+    {
+      "set": "DeviceControlToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/DeviceControlToolDefinitions.kt",
+      "sha": "fcdcb4d3d188e1139d4edbe4172cd1f3ff9d887f",
+      "definition_count": 12,
+      "names": [
+        "tapScreen",
+        "clickText",
+        "swipe",
+        "scroll",
+        "typeText",
+        "pressButton",
+        "openApp",
+        "getScreenState",
+        "findElements",
+        "captureScreen",
+        "requestScreenCapturePermission",
+        "autoPairAdb"
+      ],
+      "executor": "DeviceControlToolExecutor"
+    },
+    {
+      "set": "NoteToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/NoteToolDefinitions.kt",
+      "sha": "991b7c9e080bc8df9cd98aee978e68ae5a01dc9f",
+      "definition_count": 13,
+      "names": [
+        "searchNotes",
+        "createNote",
+        "createMultipleNotes",
+        "getNoteById",
+        "searchFolders",
+        "createFolder",
+        "updateNote",
+        "deleteNote",
+        "getAllNotes",
+        "getNotesByFolder",
+        "updateNoteFolder",
+        "deleteNoteFolder",
+        "getAllNoteFolders"
+      ],
+      "executor": "NoteToolExecutor"
+    },
+    {
+      "set": "MediaToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/MediaToolDefinitions.kt",
+      "sha": "b7029e12018757612a420c5c26e99116de0dbad2",
+      "definition_count": 16,
+      "names": [
+        "spotifyStatus",
+        "spotifyPlay",
+        "spotifyPause",
+        "spotifyNext",
+        "spotifyPrevious",
+        "spotifySearch",
+        "spotifyDevices",
+        "spotifySetDevice",
+        "gifSearch",
+        "gifDownload",
+        "memeSearch",
+        "memeCreate",
+        "videoFrame",
+        "videoSheet",
+        "cameraCapture",
+        "songRecognize"
+      ],
+      "executor": "MediaToolExecutor"
+    },
+    {
+      "set": "SmartHomeToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SmartHomeToolDefinitions.kt",
+      "sha": "5c71b1c5e41d759f4b10572058812942aa68d6e4",
+      "definition_count": 18,
+      "names": [
+        "hueDiscover",
+        "huePair",
+        "hueListLights",
+        "hueListRooms",
+        "hueListScenes",
+        "hueSetLight",
+        "hueSetRoom",
+        "hueActivateScene",
+        "sonosDiscover",
+        "sonosStatus",
+        "sonosPlayPause",
+        "sonosVolume",
+        "sonosGroup",
+        "bluetoothList",
+        "bluetoothConnect",
+        "bluetoothDisconnect",
+        "networkScan",
+        "networkPing"
+      ],
+      "executor": "SmartHomeToolExecutor"
+    }
+  ]
+}
