@@ -1,0 +1,144 @@
+{
+  "source_snapshot": "f8da3932d52933b0ea5943205198ed1812a5bd05",
+  "kind": "static_toolset_inventory",
+  "batch": 5,
+  "sets": [
+    {
+      "set": "MemoryToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/MemoryToolDefinitions.kt",
+      "sha": "9985a1526b27e5d27e5b6b8b0743c19d31de6f4b",
+      "definition_count": 10,
+      "names": [
+        "searchMemoryFacts",
+        "addMemoryFact",
+        "deleteMemoryFact",
+        "updateMemoryFact",
+        "listMemoryFacts",
+        "searchConversations",
+        "getConversationThread",
+        "traverseMemoryGraph",
+        "searchAllMemory",
+        "cortexRecord"
+      ],
+      "executor": "MemoryToolExecutor"
+    },
+    {
+      "set": "MetaToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/MetaToolDefinitions.kt",
+      "sha": "08604f5bdb5948d6d8123a5c8dac693cd988547e",
+      "definition_count": 8,
+      "names": [
+        "defineTool",
+        "getMyTools",
+        "getToolDetails",
+        "updateTool",
+        "deleteTool",
+        "approveTool",
+        "disableTool",
+        "enableTool"
+      ],
+      "executor": "MetaToolExecutor"
+    },
+    {
+      "set": "AgentToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/AgentToolDefinitions.kt",
+      "sha": "05d748501f0bfcb89850ce9149e4ad0968d83b19",
+      "definition_count": 7,
+      "names": [
+        "listAgents",
+        "spawnAgent",
+        "resumeAgent",
+        "askAssistant",
+        "browseAgentCatalogue",
+        "fetchCatalogueAgent",
+        "installCatalogueAgent"
+      ],
+      "executor": "AgentToolExecutor"
+    },
+    {
+      "set": "AgentRunToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/AgentRunToolDefinitions.kt",
+      "sha": "78282572aeff2f463aeac8cee59fefced3ebdb48",
+      "definition_count": 5,
+      "names": [
+        "listAgentRuns",
+        "getAgentRun",
+        "sendAgentMessage",
+        "cancelAgentRun",
+        "cancelAllAgentRuns"
+      ],
+      "executor": "AgentRunToolExecutor"
+    },
+    {
+      "set": "AgentAuthoringToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/AgentAuthoringToolDefinitions.kt",
+      "sha": "db96ff072ef4a7a0a8d1ab60ff1a648857358805",
+      "definition_count": 11,
+      "names": [
+        "createAgent",
+        "scheduleAgent",
+        "listSchedules",
+        "setScheduleEnabled",
+        "deleteSchedule",
+        "editAgent",
+        "deleteAgent",
+        "setAgentEnabled",
+        "publishAgent",
+        "searchAgents",
+        "listTools"
+      ],
+      "executor": "AgentAuthoringToolExecutor"
+    },
+    {
+      "set": "EmailToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/EmailToolDefinitions.kt",
+      "sha": "f423ae56adc9119b4218fe15392b5ed863cdd826",
+      "definition_count": 8,
+      "names": [
+        "emailList",
+        "emailRead",
+        "emailSearch",
+        "emailSend",
+        "emailReply",
+        "emailForward",
+        "emailMove",
+        "emailDelete"
+      ],
+      "executor": "EmailToolExecutor"
+    },
+    {
+      "set": "FileSystemToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/FileSystemToolDefinitions.kt",
+      "sha": "3b37c1a515bb5a973616fac11adbf856757095bd",
+      "definition_count": 8,
+      "names": [
+        "fsFindFiles",
+        "fsCopyFile",
+        "fsMoveFile",
+        "fsDeleteFile",
+        "fsGetFileInfo",
+        "createArchive",
+        "extractArchive",
+        "listArchive"
+      ],
+      "executor": "FileSystemToolExecutor"
+    },
+    {
+      "set": "EncryptionToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/EncryptionToolDefinitions.kt",
+      "sha": "3f2516d12ffb72e2161de0208d9d5ac338e6857c",
+      "definition_count": 8,
+      "names": [
+        "encryptAes",
+        "decryptAes",
+        "generateAesKey",
+        "hashData",
+        "base64Encode",
+        "base64Decode",
+        "encryptFile",
+        "decryptFile"
+      ],
+      "executor": "EncryptionToolExecutor"
+    }
+  ]
+}
