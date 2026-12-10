@@ -1,0 +1,95 @@
+{
+  "source_snapshot": "f8da3932d52933b0ea5943205198ed1812a5bd05",
+  "kind": "static_toolset_inventory",
+  "batch": 3,
+  "sets": [
+    {
+      "set": "SshToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SshToolDefinitions.kt",
+      "sha": "013dda7e1b5633cb368d5816861381c9973a729d",
+      "definition_count": 3,
+      "names": [
+        "sshConnect",
+        "sshExec",
+        "sshDisconnect"
+      ],
+      "executor": "SshToolExecutor"
+    },
+    {
+      "set": "PlanningToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/PlanningToolDefinitions.kt",
+      "sha": "482a15f353589a50f0d9b3efc71634a2d2797137",
+      "definition_count": 4,
+      "names": [
+        "createPlan",
+        "updatePlanStep",
+        "getActivePlans",
+        "deletePlan"
+      ],
+      "executor": "PlanningToolExecutor"
+    },
+    {
+      "set": "DecisionToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/DecisionToolDefinitions.kt",
+      "sha": "0465d295fc8b149ed2ca04c9a09e30723f997156",
+      "definition_count": 1,
+      "names": [
+        "recordDecision"
+      ],
+      "executor": "DecisionToolExecutor"
+    },
+    {
+      "set": "AgentReportToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/AgentReportToolDefinitions.kt",
+      "sha": "1adb1229a826ac0f96195a3f7eec081cf1b91768",
+      "definition_count": 1,
+      "names": [
+        "reportToPerson"
+      ],
+      "executor": "AgentReportToolExecutor"
+    },
+    {
+      "set": "VerificationToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/VerificationToolDefinitions.kt",
+      "sha": "42bc1d0d2f10e08a609c48875cd169500852606c",
+      "definition_count": 1,
+      "names": [
+        "recordVerification"
+      ],
+      "executor": "VerificationToolExecutor"
+    },
+    {
+      "set": "MemoryWriteToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/MemoryWriteToolDefinitions.kt",
+      "sha": "723cf9b96c26bd0a42addad145857d0c6df44889",
+      "definition_count": 1,
+      "names": [
+        "rememberThis"
+      ],
+      "executor": "MemoryWriteToolExecutor"
+    },
+    {
+      "set": "ArtefactToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/ArtefactToolDefinitions.kt",
+      "sha": "7038071428f754565e83dc475f7de621305838c7",
+      "definition_count": 1,
+      "names": [
+        "recordOutput"
+      ],
+      "executor": "ArtefactToolExecutor"
+    },
+    {
+      "set": "ApprovalToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/ApprovalToolDefinitions.kt",
+      "sha": "51c5928e82e5e5df3f0ea7bea864e1dbf4f3fcfb",
+      "definition_count": 4,
+      "names": [
+        "getPendingApprovals",
+        "getApprovalDetails",
+        "approveItem",
+        "rejectItem"
+      ],
+      "executor": "ApprovalToolExecutor"
+    }
+  ]
+}
