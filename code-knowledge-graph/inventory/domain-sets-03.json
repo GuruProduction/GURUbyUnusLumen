@@ -1,0 +1,124 @@
+{
+  "source_snapshot": "f8da3932d52933b0ea5943205198ed1812a5bd05",
+  "kind": "device_domain_inventory",
+  "batch": 3,
+  "registrations": [
+    {
+      "declared_objects": [
+        "InputInjectionDomainModule"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/InputInjectionDomainTools.kt",
+      "sha": "b65ce24eaff511b673d0a265f524560bad3c6ffe",
+      "definition_count": 1,
+      "names": [
+        "injectInput"
+      ],
+      "executors": [
+        "InputInjectionDomainExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "LocationDomainModule"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/LocationDomainTools.kt",
+      "sha": "9fd4a724009a7bc8fad8c22558d0d3a876548460",
+      "definition_count": 3,
+      "names": [
+        "locationWatch",
+        "locationHistory",
+        "photoLocation"
+      ],
+      "executors": [
+        "LocationDomainExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "PhoneToolDefinitions",
+        "PhoneDomainModule"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "definition_count": 15,
+      "names": [
+        "phoneCall",
+        "answerCall",
+        "endCall",
+        "phoneState",
+        "phoneNumbers",
+        "precisePhoneState",
+        "outgoingCallWatch",
+        "sipStatus",
+        "registerCallAccount",
+        "handoverCall",
+        "smsRead",
+        "smsSend",
+        "smsWatch",
+        "wapPush",
+        "cellBroadcasts"
+      ],
+      "executors": [
+        "PhoneToolExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "PrivilegedCaptureDomainModule"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/PrivilegedCaptureDomainTools.kt",
+      "sha": "8006cc5233449f7a781533d7779ab7c039fab12b",
+      "definition_count": 3,
+      "names": [
+        "captureOutput",
+        "captureVideoOutput",
+        "captureSecureOutput"
+      ],
+      "executors": [
+        "PrivilegedCaptureDomainExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "SensorsDomainModule"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/SensorsDomainTools.kt",
+      "sha": "160e105f74b1ca38f238a1ea75c971464fb49022",
+      "definition_count": 5,
+      "names": [
+        "sensorStream",
+        "bodySensors",
+        "backgroundHealth",
+        "activityRecognition",
+        "uwbRange"
+      ],
+      "executors": [
+        "SensorsDomainExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "SettingsControlDomainModule"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/SettingsControlDomainTools.kt",
+      "sha": "f3d127705106f182a3c7aaf65782ab49080140c2",
+      "definition_count": 11,
+      "names": [
+        "settingsWrite",
+        "secureSettingsWrite",
+        "timeSet",
+        "configurationChange",
+        "overlayCreate",
+        "overlayRemove",
+        "expandStatusBar",
+        "setWallpaper",
+        "biometricAuth",
+        "vibrate",
+        "keepAwake"
+      ],
+      "executors": [
+        "SettingsControlDomainExecutor"
+      ]
+    }
+  ]
+}
