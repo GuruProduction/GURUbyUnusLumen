@@ -1,0 +1,95 @@
+{
+  "source_snapshot": "f8da3932d52933b0ea5943205198ed1812a5bd05",
+  "kind": "static_toolset_inventory",
+  "batch": 1,
+  "sets": [
+    {
+      "set": "UtilToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/UtilToolDefinitions.kt",
+      "sha": "1709d492857c4b1c1cc374bdebcb93dd9147157f",
+      "definition_count": 1,
+      "names": [
+        "formatDate"
+      ],
+      "executor": "UtilToolExecutor"
+    },
+    {
+      "set": "PromptToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/PromptToolDefinitions.kt",
+      "sha": "57b7f684608aacee1b8586fd66c5bd754c810f78",
+      "definition_count": 4,
+      "names": [
+        "getSystemPrompt",
+        "listPromptSections",
+        "readPromptSection",
+        "proposePromptEdit"
+      ],
+      "executor": "PromptToolExecutor"
+    },
+    {
+      "set": "FileProcessingToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/FileProcessingToolDefinitions.kt",
+      "sha": "00405881a0e3d69ff689db017aabb20f850dd99f",
+      "definition_count": 1,
+      "names": [
+        "processFile"
+      ],
+      "executor": "FileProcessingToolExecutor"
+    },
+    {
+      "set": "LuxifyToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/LuxifyToolDefinitions.kt",
+      "sha": "d4c9fa084c9e0da759b8a6180d9c159bd8746141",
+      "definition_count": 2,
+      "names": [
+        "useSkill",
+        "searchSkills"
+      ],
+      "executor": "LuxifyToolExecutor"
+    },
+    {
+      "set": "ToolResultToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/ToolResultToolDefinitions.kt",
+      "sha": "125ea55c9e87994278d9ca2ea9f4e2cfa011a7b8",
+      "definition_count": 2,
+      "names": [
+        "getToolResult",
+        "searchToolResults"
+      ],
+      "executor": "ToolResultToolExecutor"
+    },
+    {
+      "set": "ContactsToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/ContactsToolDefinitions.kt",
+      "sha": "65b6bb009d0bc70385ef5c74e8a0331ff696ae86",
+      "definition_count": 2,
+      "names": [
+        "searchContacts",
+        "getContact"
+      ],
+      "executor": "ContactsToolExecutor"
+    },
+    {
+      "set": "ScreenToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/ScreenToolDefinitions.kt",
+      "sha": "de3eb60d3acd9c3b07b3391cbb708752f58c9653",
+      "definition_count": 2,
+      "names": [
+        "takeScreenshot",
+        "recordScreen"
+      ],
+      "executor": "ScreenToolExecutor"
+    },
+    {
+      "set": "ProcessToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/ProcessToolDefinitions.kt",
+      "sha": "6d977e9f7428916ab4258822befdda22823edb9c",
+      "definition_count": 2,
+      "names": [
+        "listProcesses",
+        "killProcess"
+      ],
+      "executor": "ProcessToolExecutor"
+    }
+  ]
+}
