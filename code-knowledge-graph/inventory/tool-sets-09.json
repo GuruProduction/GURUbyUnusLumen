@@ -1,0 +1,225 @@
+{
+  "source_snapshot": "f8da3932d52933b0ea5943205198ed1812a5bd05",
+  "kind": "static_toolset_inventory",
+  "batch": 9,
+  "sets": [
+    {
+      "set": "ProductivityToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/ProductivityToolDefinitions.kt",
+      "sha": "9d845b1d729aeaeb1f78f662e9513745a9ddb4c8",
+      "definition_count": 11,
+      "names": [
+        "trelloLogin",
+        "notionLogin",
+        "trelloBoards",
+        "trelloLists",
+        "trelloCards",
+        "trelloCreateCard",
+        "trelloMoveCard",
+        "notionSearch",
+        "notionGetPage",
+        "notionCreatePage",
+        "diagramCreate"
+      ],
+      "executor": "ProductivityToolExecutor"
+    },
+    {
+      "set": "GitHubToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/GitHubToolDefinitions.kt",
+      "sha": "da92d25af72c4f688f66f980ee2b9c89cc861e00",
+      "definition_count": 46,
+      "names": [
+        "githubStatus",
+        "githubLogin",
+        "githubLoginCheck",
+        "githubLogout",
+        "githubRepoInfo",
+        "githubRepoList",
+        "githubRepoCreate",
+        "githubRepoFork",
+        "githubRepoStar",
+        "githubRepoTree",
+        "githubRepoDownload",
+        "githubFileRead",
+        "githubFileWrite",
+        "githubFileDelete",
+        "githubPush",
+        "githubBranchList",
+        "githubBranchCreate",
+        "githubBranchDelete",
+        "githubCommitList",
+        "githubCommitView",
+        "githubPrList",
+        "githubPrView",
+        "githubPrCreate",
+        "githubPrMerge",
+        "githubPrComment",
+        "githubPrClose",
+        "githubPrFiles",
+        "githubIssueList",
+        "githubIssueView",
+        "githubIssueCreate",
+        "githubIssueComment",
+        "githubIssueClose",
+        "githubIssueEdit",
+        "githubReleaseList",
+        "githubReleaseCreate",
+        "githubReleaseUploadAsset",
+        "githubReleaseDelete",
+        "githubRunList",
+        "githubRunView",
+        "githubRunDispatch",
+        "githubRunCancel",
+        "githubSearch",
+        "githubNotificationList",
+        "githubGistList",
+        "githubGistCreate",
+        "githubApi"
+      ],
+      "executor": "GitHubToolExecutor"
+    },
+    {
+      "set": "GitToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/GitToolDefinitions.kt",
+      "sha": "512a5464daa8cffda6017f6b046f45e59833cbeb",
+      "definition_count": 12,
+      "names": [
+        "gitClone",
+        "gitPull",
+        "gitFetch",
+        "gitStatus",
+        "gitDiff",
+        "gitLog",
+        "gitAdd",
+        "gitCommit",
+        "gitPush",
+        "gitBranch",
+        "gitCheckout",
+        "gitVersion"
+      ],
+      "executor": "GitToolExecutor"
+    },
+    {
+      "set": "ThemeToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/ThemeToolDefinitions.kt",
+      "sha": "fe2fc8938d98704b6c15e77664f5a1617c0fe9b4",
+      "definition_count": 18,
+      "names": [
+        "get_current_theme",
+        "set_theme_color",
+        "apply_theme_preset",
+        "reset_theme",
+        "export_theme",
+        "import_theme",
+        "list_theme_presets",
+        "set_theme_corner_radius",
+        "set_theme_font",
+        "list_available_fonts",
+        "reset_theme_font",
+        "set_font_scale",
+        "set_chat_colour",
+        "reset_chat_colour",
+        "get_layout_config",
+        "set_layout_property",
+        "apply_layout_preset",
+        "reset_layout_config"
+      ],
+      "executor": "ThemeToolExecutor"
+    },
+    {
+      "set": "ProjectToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/ProjectToolDefinitions.kt",
+      "sha": "a1287db22fcbdaafec6da6d2988231c8b7b58f5d",
+      "definition_count": 19,
+      "names": [
+        "create_project",
+        "search_projects",
+        "get_all_projects",
+        "get_project",
+        "update_project",
+        "delete_project",
+        "add_project_message",
+        "get_project_messages",
+        "search_project_messages",
+        "add_project_document",
+        "get_project_documents",
+        "search_project_documents",
+        "update_project_document",
+        "delete_project_document",
+        "add_project_fact",
+        "get_project_facts",
+        "search_project_facts",
+        "delete_project_fact",
+        "get_project_summaries"
+      ],
+      "executor": "ProjectToolExecutor"
+    },
+    {
+      "set": "NoteToSelfToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/NoteToSelfToolDefinitions.kt",
+      "sha": "807652ce9000ea0647a102d04f5048e89f90f1e1",
+      "definition_count": 6,
+      "names": [
+        "createNoteToSelf",
+        "listNotesToSelf",
+        "updateNoteToSelf",
+        "deleteNoteToSelf",
+        "enableNoteToSelf",
+        "disableNoteToSelf"
+      ],
+      "executor": "NoteToSelfToolExecutor"
+    },
+    {
+      "set": "ObservationToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/ObservationToolDefinitions.kt",
+      "sha": "d0cc9ae0845363ab6b3f04587b5d62e32f06b7ab",
+      "definition_count": 2,
+      "names": [
+        "logObservation",
+        "getObservations"
+      ],
+      "executor": "ObservationToolExecutor"
+    },
+    {
+      "set": "MaskToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/MaskToolDefinitions.kt",
+      "sha": "69a8784c85e37e4569735404d3957d8c81c06823",
+      "definition_count": 2,
+      "names": [
+        "listGuruMasks",
+        "getGuruMask"
+      ],
+      "executor": "MaskToolExecutor"
+    },
+    {
+      "set": "HeartbeatToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/HeartbeatToolDefinitions.kt",
+      "sha": "c0023dd4bd8c7553c174ad5e49a3b27d0cb9a59c",
+      "definition_count": 9,
+      "names": [
+        "getHeartbeatPrompt",
+        "saveHeartbeatPrompt",
+        "fireHeartbeatNow",
+        "listHeartbeatBookings",
+        "bookHeartbeat",
+        "updateHeartbeatBooking",
+        "setHeartbeatEnabled",
+        "readHeartbeatDay",
+        "removeHeartbeatBooking"
+      ],
+      "executor": "HeartbeatToolExecutor"
+    },
+    {
+      "set": "MediaToolDefinitionsPlus",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/GuruMediaToolDefinitions.kt",
+      "sha": "15cfec76206b4ea357ae553920bf9729f687ecba",
+      "definition_count": 3,
+      "names": [
+        "mediaZoom",
+        "mediaSearch",
+        "mediaRecall"
+      ],
+      "executor": null
+    }
+  ]
+}
