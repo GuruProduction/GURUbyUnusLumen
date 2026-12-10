@@ -1,0 +1,1882 @@
+{
+  "schema": "guru-device-domain-tool-inventory/v1",
+  "repository": "GuruProduction/GURUbyUnusLumen",
+  "source_snapshot": "f8da3932d52933b0ea5943205198ed1812a5bd05",
+  "domain_module_count": 26,
+  "domain_modules": [
+    "AccountsCalendarDomainModule",
+    "AlarmsMiscDomainModule",
+    "BrainBackupDomainModule",
+    "PromptRowDomainModule",
+    "AppUsageNotifyDomainModule",
+    "AppsManagementDomainModule",
+    "BluetoothDomainModule",
+    "CallLogContactsDomainModule",
+    "CameraAudioDomainModule",
+    "DevicePowerIntrospectDomainModule",
+    "DiagnosticsDomainModule",
+    "SmartHomeDomainModule",
+    "IrDomainModule",
+    "TvDomainModule",
+    "NetworkDomainModule",
+    "NetworkWifiDomainModule",
+    "NfcMediaDomainModule",
+    "NotificationDomainModule",
+    "AccountCredentialsDomainModule",
+    "PermissionDomainModule",
+    "InputInjectionDomainModule",
+    "LocationDomainModule",
+    "PhoneDomainModule",
+    "PrivilegedCaptureDomainModule",
+    "SensorsDomainModule",
+    "SettingsControlDomainModule"
+  ],
+  "registration_set_count": 30,
+  "definition_count": 140,
+  "unique_names": 140,
+  "collisions": [],
+  "registrations": [
+    {
+      "domain": "AccountsCalendarDomainModule",
+      "toolset": "AccountsCalendarDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AccountsCalendarDomainTools.kt",
+      "sha": "25ee4764bf1bd1ffead80b8faa85bbd800045e3e",
+      "executor": "AccountsCalendarDomainExecutor",
+      "definition_count": 3,
+      "names": [
+        "calendarRead",
+        "calendarWrite",
+        "accountsManage"
+      ]
+    },
+    {
+      "domain": "AlarmsMiscDomainModule",
+      "toolset": "AlarmsMiscDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AlarmsMiscDomainTools.kt",
+      "sha": "9aa09f3eb357eceffce0fddb638279de7bc4afb6",
+      "executor": "AlarmsMiscDomainExecutor",
+      "definition_count": 3,
+      "names": [
+        "setSystemAlarm",
+        "automationStatus",
+        "bootReceiverState"
+      ]
+    },
+    {
+      "domain": "BrainBackupDomainModule",
+      "toolset": "BrainBackupDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/backup/BrainBackupDomainTools.kt",
+      "sha": "c4d17dc9fadeb44d707796abad5c38e3e2b6259b",
+      "executor": "BrainBackupDomainExecutor",
+      "definition_count": 4,
+      "names": [
+        "brainSnapshotCreate",
+        "brainSnapshotVerify",
+        "brainSnapshotRestore",
+        "brainSnapshotList"
+      ]
+    },
+    {
+      "domain": "PromptRowDomainModule",
+      "toolset": "PromptRowDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/prompt/PromptRowDomainTools.kt",
+      "sha": "5b1eabb46618e5a7a341c1486ee2a9b2005f5aab",
+      "executor": "PromptRowDomainExecutor",
+      "definition_count": 5,
+      "names": [
+        "listPromptRows",
+        "getPromptRow",
+        "updatePromptRow",
+        "resetPromptOverride",
+        "listAssemblingPrompts"
+      ]
+    },
+    {
+      "domain": "AppUsageNotifyDomainModule",
+      "toolset": "AppUsageNotifyDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AppUsageNotifyDomainTools.kt",
+      "sha": "4da5300a89bff3aab959a5946e839d9c05afba49",
+      "executor": "AppUsageNotifyDomainExecutor",
+      "definition_count": 3,
+      "names": [
+        "appUsage",
+        "notify",
+        "dndControl"
+      ]
+    },
+    {
+      "domain": "AppsManagementDomainModule",
+      "toolset": "AppsManagementDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AppsManagementDomainTools.kt",
+      "sha": "0e5377bf490696593d50d4a4cf71f4ddade3d281",
+      "executor": "AppsManagementDomainExecutor",
+      "definition_count": 9,
+      "names": [
+        "appSizes",
+        "forceStopApp",
+        "killBackgroundApp",
+        "clearAppCache",
+        "startAnyActivity",
+        "reorderTasks",
+        "requestInstallApp",
+        "requestUninstallApp",
+        "launchFromBackground"
+      ]
+    },
+    {
+      "domain": "BluetoothDomainModule",
+      "toolset": "BluetoothDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/BluetoothDomainTools.kt",
+      "sha": "d6cff655ee6a8c83a2abdc08da96d9c914e308be",
+      "executor": "BluetoothDomainExecutor",
+      "definition_count": 5,
+      "names": [
+        "bleScan",
+        "bluetoothPair",
+        "bluetoothUnpair",
+        "bluetoothAdvertise",
+        "bluetoothAdapter"
+      ]
+    },
+    {
+      "domain": "CallLogContactsDomainModule",
+      "toolset": "CallLogContactsDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/CallLogContactsDomainTools.kt",
+      "sha": "956384d9c67963a16362a890a37a343a068c044b",
+      "executor": "CallLogContactsDomainExecutor",
+      "definition_count": 8,
+      "names": [
+        "callLogRead",
+        "callLogWrite",
+        "contactsList",
+        "contactCreate",
+        "contactsUpdate",
+        "contactsDelete",
+        "contactPhoto",
+        "accountsList"
+      ]
+    },
+    {
+      "domain": "CameraAudioDomainModule",
+      "toolset": "CameraAudioDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/CameraAudioDomainTools.kt",
+      "sha": "44bdc3bdfe76099132d0562f00c72a8eb6c0f6ac",
+      "executor": "CameraAudioDomainExecutor",
+      "definition_count": 5,
+      "names": [
+        "cameraVideo",
+        "cameraTorch",
+        "audioRoute",
+        "listenStart",
+        "listenStop"
+      ]
+    },
+    {
+      "domain": "DevicePowerIntrospectDomainModule",
+      "toolset": "DevicePowerIntrospectDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/DevicePowerIntrospectDomainTools.kt",
+      "sha": "3657f58b88ba8db45273e9c6b61e6e3ecb217704",
+      "executor": "DevicePowerIntrospectDomainExecutor",
+      "definition_count": 8,
+      "names": [
+        "powerControl",
+        "batteryDetail",
+        "readLogs",
+        "systemDump",
+        "factoryReset",
+        "deviceReboot",
+        "deviceShutdown",
+        "processLimit"
+      ]
+    },
+    {
+      "domain": "DiagnosticsDomainModule",
+      "toolset": "DiagnosticsDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/diagnostics/DiagnosticsDomainTools.kt",
+      "sha": "b9a81b3e7b84d0827cfbc079b3a50adaee0aafb9",
+      "executor": "DiagnosticsDomainExecutor",
+      "definition_count": 2,
+      "names": [
+        "diagnosticMode",
+        "factoryTest"
+      ]
+    },
+    {
+      "domain": "SmartHomeDomainModule",
+      "toolset": "FabricToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/FabricTools.kt",
+      "sha": "8c78e5f5254e3ed7dc6b83876e61f35e75ac8fb2",
+      "executor": "FabricToolExecutor",
+      "definition_count": 5,
+      "names": [
+        "smartDevices",
+        "smartControl",
+        "smartState",
+        "smartScene",
+        "smartCommission"
+      ]
+    },
+    {
+      "domain": "IrDomainModule",
+      "toolset": "IrToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/ir/IrTools.kt",
+      "sha": "7225981d7372f319f6473126a4a807dfa0645c29",
+      "executor": "IrToolExecutor",
+      "definition_count": 3,
+      "names": [
+        "irDevices",
+        "irLearn",
+        "irImport"
+      ]
+    },
+    {
+      "domain": "TvDomainModule",
+      "toolset": "TvToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/tv/TvTools.kt",
+      "sha": "28e2a3e4c4c7fe99edc34015dcab54f29cc9e43d",
+      "executor": "TvToolExecutor",
+      "definition_count": 4,
+      "names": [
+        "tvDiscover",
+        "tvPress",
+        "tvLaunch",
+        "tvType"
+      ]
+    },
+    {
+      "domain": "NetworkWifiDomainModule",
+      "toolset": "NetworkWifiDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/NetworkWifiDomainTools.kt",
+      "sha": "54c2c8bd5ad0bb24a50d24371d7b63aaec564da1",
+      "executor": "NetworkWifiDomainExecutor",
+      "definition_count": 8,
+      "names": [
+        "networkState",
+        "wifiInfo",
+        "wifiSetEnabled",
+        "networkSetEnabled",
+        "wifiNearby",
+        "vpnControl",
+        "ipsecTunnels",
+        "multicastLock"
+      ]
+    },
+    {
+      "domain": "NfcMediaDomainModule",
+      "toolset": "NfcMediaDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/NfcMediaDomainTools.kt",
+      "sha": "b6183aea981b0cc856ceadd0b98b1290430451ed",
+      "executor": "NfcMediaDomainExecutor",
+      "definition_count": 4,
+      "names": [
+        "mediaLibrary",
+        "nfcRead",
+        "nfcWrite",
+        "nfcTransactions"
+      ]
+    },
+    {
+      "domain": "NotificationDomainModule",
+      "toolset": "NotificationDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/notification/NotificationDomainTools.kt",
+      "sha": "cc12476c3527455a2e34796e23e30379a645f2c7",
+      "executor": "NotificationDomainExecutor",
+      "definition_count": 4,
+      "names": [
+        "notificationStream",
+        "notificationWait",
+        "notificationDismiss",
+        "notificationAction"
+      ]
+    },
+    {
+      "domain": "AccountCredentialsDomainModule",
+      "toolset": "AccountCredentialsDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AccountCredentialsDomainTools.kt",
+      "sha": "fd3d7070e506113804a8be2c3955543cd46bd1a1",
+      "executor": "AccountCredentialsDomainExecutor",
+      "definition_count": 1,
+      "names": [
+        "accountToken"
+      ]
+    },
+    {
+      "domain": "PermissionDomainModule",
+      "toolset": "PermissionDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/PermissionDomainTools.kt",
+      "sha": "4eb992e33d923c9427ffe83810c5abb197962aea",
+      "executor": "PermissionDomainExecutor",
+      "definition_count": 3,
+      "names": [
+        "permissionStatus",
+        "permissionRequest",
+        "permissionRoute"
+      ]
+    },
+    {
+      "domain": "InputInjectionDomainModule",
+      "toolset": "InputInjectionDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/InputInjectionDomainTools.kt",
+      "sha": "b65ce24eaff511b673d0a265f524560bad3c6ffe",
+      "executor": "InputInjectionDomainExecutor",
+      "definition_count": 1,
+      "names": [
+        "injectInput"
+      ]
+    },
+    {
+      "domain": "LocationDomainModule",
+      "toolset": "LocationDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/LocationDomainTools.kt",
+      "sha": "9fd4a724009a7bc8fad8c22558d0d3a876548460",
+      "executor": "LocationDomainExecutor",
+      "definition_count": 3,
+      "names": [
+        "locationWatch",
+        "locationHistory",
+        "photoLocation"
+      ]
+    },
+    {
+      "domain": "PhoneDomainModule",
+      "toolset": "PhoneToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "executor": "PhoneToolExecutor",
+      "definition_count": 15,
+      "names": [
+        "phoneCall",
+        "answerCall",
+        "endCall",
+        "phoneState",
+        "phoneNumbers",
+        "precisePhoneState",
+        "outgoingCallWatch",
+        "sipStatus",
+        "registerCallAccount",
+        "handoverCall",
+        "smsRead",
+        "smsSend",
+        "smsWatch",
+        "wapPush",
+        "cellBroadcasts"
+      ]
+    },
+    {
+      "domain": "PrivilegedCaptureDomainModule",
+      "toolset": "PrivilegedCaptureDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/PrivilegedCaptureDomainTools.kt",
+      "sha": "8006cc5233449f7a781533d7779ab7c039fab12b",
+      "executor": "PrivilegedCaptureDomainExecutor",
+      "definition_count": 3,
+      "names": [
+        "captureOutput",
+        "captureVideoOutput",
+        "captureSecureOutput"
+      ]
+    },
+    {
+      "domain": "SensorsDomainModule",
+      "toolset": "SensorsDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/SensorsDomainTools.kt",
+      "sha": "160e105f74b1ca38f238a1ea75c971464fb49022",
+      "executor": "SensorsDomainExecutor",
+      "definition_count": 5,
+      "names": [
+        "sensorStream",
+        "bodySensors",
+        "backgroundHealth",
+        "activityRecognition",
+        "uwbRange"
+      ]
+    },
+    {
+      "domain": "SettingsControlDomainModule",
+      "toolset": "SettingsControlDomainTools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/SettingsControlDomainTools.kt",
+      "sha": "f3d127705106f182a3c7aaf65782ab49080140c2",
+      "executor": "SettingsControlDomainExecutor",
+      "definition_count": 11,
+      "names": [
+        "settingsWrite",
+        "secureSettingsWrite",
+        "timeSet",
+        "configurationChange",
+        "overlayCreate",
+        "overlayRemove",
+        "expandStatusBar",
+        "setWallpaper",
+        "biometricAuth",
+        "vibrate",
+        "keepAwake"
+      ]
+    },
+    {
+      "domain": "NetworkDomainModule",
+      "toolset": "NetworkToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkTools.kt",
+      "sha": "8db309feba5a6f04b8652dbfb87c825c6bf6d520",
+      "executor": "NetworkToolExecutor",
+      "definition_count": 3,
+      "names": [
+        "netHosts",
+        "netProbe",
+        "netEverything"
+      ]
+    },
+    {
+      "domain": "NetworkDomainModule",
+      "toolset": "NetworkReconToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkReconTools.kt",
+      "sha": "592ce4795ab1da7498297a789f80b4b7245ed9de",
+      "executor": "NetworkReconExecutor",
+      "definition_count": 2,
+      "names": [
+        "netRecon",
+        "netDeepScan"
+      ]
+    },
+    {
+      "domain": "NetworkDomainModule",
+      "toolset": "NetworkMapToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkMapTools.kt",
+      "sha": "13e6024596204016dc961560f9e909c6be394780",
+      "executor": "NetworkMapExecutor",
+      "definition_count": 4,
+      "names": [
+        "netMap",
+        "netLook",
+        "netName",
+        "netHistory"
+      ]
+    },
+    {
+      "domain": "NetworkDomainModule",
+      "toolset": "NetworkControlToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkControlTools.kt",
+      "sha": "dbb7321ea4a7cbf1d72a510336b668a01e09580b",
+      "executor": "NetworkControlExecutor",
+      "definition_count": 4,
+      "names": [
+        "netUpnp",
+        "netDial",
+        "netWake",
+        "netAdapters"
+      ]
+    },
+    {
+      "domain": "NetworkDomainModule",
+      "toolset": "XboxToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/XboxTools.kt",
+      "sha": "84baab275acffacd638061f0b1b6c25ed98853df",
+      "executor": "XboxToolExecutor",
+      "definition_count": 2,
+      "names": [
+        "xboxDiscover",
+        "xboxControl"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "domain-tool:calendarRead",
+      "name": "calendarRead",
+      "domain": "AccountsCalendarDomainModule",
+      "tool_set": "AccountsCalendarDomainTools",
+      "executor": "AccountsCalendarDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AccountsCalendarDomainTools.kt",
+      "source_sha": "25ee4764bf1bd1ffead80b8faa85bbd800045e3e",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:calendarWrite",
+      "name": "calendarWrite",
+      "domain": "AccountsCalendarDomainModule",
+      "tool_set": "AccountsCalendarDomainTools",
+      "executor": "AccountsCalendarDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AccountsCalendarDomainTools.kt",
+      "source_sha": "25ee4764bf1bd1ffead80b8faa85bbd800045e3e",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:accountsManage",
+      "name": "accountsManage",
+      "domain": "AccountsCalendarDomainModule",
+      "tool_set": "AccountsCalendarDomainTools",
+      "executor": "AccountsCalendarDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AccountsCalendarDomainTools.kt",
+      "source_sha": "25ee4764bf1bd1ffead80b8faa85bbd800045e3e",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:setSystemAlarm",
+      "name": "setSystemAlarm",
+      "domain": "AlarmsMiscDomainModule",
+      "tool_set": "AlarmsMiscDomainTools",
+      "executor": "AlarmsMiscDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AlarmsMiscDomainTools.kt",
+      "source_sha": "9aa09f3eb357eceffce0fddb638279de7bc4afb6",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:automationStatus",
+      "name": "automationStatus",
+      "domain": "AlarmsMiscDomainModule",
+      "tool_set": "AlarmsMiscDomainTools",
+      "executor": "AlarmsMiscDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AlarmsMiscDomainTools.kt",
+      "source_sha": "9aa09f3eb357eceffce0fddb638279de7bc4afb6",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:bootReceiverState",
+      "name": "bootReceiverState",
+      "domain": "AlarmsMiscDomainModule",
+      "tool_set": "AlarmsMiscDomainTools",
+      "executor": "AlarmsMiscDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AlarmsMiscDomainTools.kt",
+      "source_sha": "9aa09f3eb357eceffce0fddb638279de7bc4afb6",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:brainSnapshotCreate",
+      "name": "brainSnapshotCreate",
+      "domain": "BrainBackupDomainModule",
+      "tool_set": "BrainBackupDomainTools",
+      "executor": "BrainBackupDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/backup/BrainBackupDomainTools.kt",
+      "source_sha": "c4d17dc9fadeb44d707796abad5c38e3e2b6259b",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:brainSnapshotVerify",
+      "name": "brainSnapshotVerify",
+      "domain": "BrainBackupDomainModule",
+      "tool_set": "BrainBackupDomainTools",
+      "executor": "BrainBackupDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/backup/BrainBackupDomainTools.kt",
+      "source_sha": "c4d17dc9fadeb44d707796abad5c38e3e2b6259b",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:brainSnapshotRestore",
+      "name": "brainSnapshotRestore",
+      "domain": "BrainBackupDomainModule",
+      "tool_set": "BrainBackupDomainTools",
+      "executor": "BrainBackupDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/backup/BrainBackupDomainTools.kt",
+      "source_sha": "c4d17dc9fadeb44d707796abad5c38e3e2b6259b",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:brainSnapshotList",
+      "name": "brainSnapshotList",
+      "domain": "BrainBackupDomainModule",
+      "tool_set": "BrainBackupDomainTools",
+      "executor": "BrainBackupDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/backup/BrainBackupDomainTools.kt",
+      "source_sha": "c4d17dc9fadeb44d707796abad5c38e3e2b6259b",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:listPromptRows",
+      "name": "listPromptRows",
+      "domain": "PromptRowDomainModule",
+      "tool_set": "PromptRowDomainTools",
+      "executor": "PromptRowDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/prompt/PromptRowDomainTools.kt",
+      "source_sha": "5b1eabb46618e5a7a341c1486ee2a9b2005f5aab",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:getPromptRow",
+      "name": "getPromptRow",
+      "domain": "PromptRowDomainModule",
+      "tool_set": "PromptRowDomainTools",
+      "executor": "PromptRowDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/prompt/PromptRowDomainTools.kt",
+      "source_sha": "5b1eabb46618e5a7a341c1486ee2a9b2005f5aab",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:updatePromptRow",
+      "name": "updatePromptRow",
+      "domain": "PromptRowDomainModule",
+      "tool_set": "PromptRowDomainTools",
+      "executor": "PromptRowDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/prompt/PromptRowDomainTools.kt",
+      "source_sha": "5b1eabb46618e5a7a341c1486ee2a9b2005f5aab",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:resetPromptOverride",
+      "name": "resetPromptOverride",
+      "domain": "PromptRowDomainModule",
+      "tool_set": "PromptRowDomainTools",
+      "executor": "PromptRowDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/prompt/PromptRowDomainTools.kt",
+      "source_sha": "5b1eabb46618e5a7a341c1486ee2a9b2005f5aab",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:listAssemblingPrompts",
+      "name": "listAssemblingPrompts",
+      "domain": "PromptRowDomainModule",
+      "tool_set": "PromptRowDomainTools",
+      "executor": "PromptRowDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/prompt/PromptRowDomainTools.kt",
+      "source_sha": "5b1eabb46618e5a7a341c1486ee2a9b2005f5aab",
+      "ordinal": 5
+    },
+    {
+      "id": "domain-tool:appUsage",
+      "name": "appUsage",
+      "domain": "AppUsageNotifyDomainModule",
+      "tool_set": "AppUsageNotifyDomainTools",
+      "executor": "AppUsageNotifyDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AppUsageNotifyDomainTools.kt",
+      "source_sha": "4da5300a89bff3aab959a5946e839d9c05afba49",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:notify",
+      "name": "notify",
+      "domain": "AppUsageNotifyDomainModule",
+      "tool_set": "AppUsageNotifyDomainTools",
+      "executor": "AppUsageNotifyDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AppUsageNotifyDomainTools.kt",
+      "source_sha": "4da5300a89bff3aab959a5946e839d9c05afba49",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:dndControl",
+      "name": "dndControl",
+      "domain": "AppUsageNotifyDomainModule",
+      "tool_set": "AppUsageNotifyDomainTools",
+      "executor": "AppUsageNotifyDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AppUsageNotifyDomainTools.kt",
+      "source_sha": "4da5300a89bff3aab959a5946e839d9c05afba49",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:appSizes",
+      "name": "appSizes",
+      "domain": "AppsManagementDomainModule",
+      "tool_set": "AppsManagementDomainTools",
+      "executor": "AppsManagementDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AppsManagementDomainTools.kt",
+      "source_sha": "0e5377bf490696593d50d4a4cf71f4ddade3d281",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:forceStopApp",
+      "name": "forceStopApp",
+      "domain": "AppsManagementDomainModule",
+      "tool_set": "AppsManagementDomainTools",
+      "executor": "AppsManagementDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AppsManagementDomainTools.kt",
+      "source_sha": "0e5377bf490696593d50d4a4cf71f4ddade3d281",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:killBackgroundApp",
+      "name": "killBackgroundApp",
+      "domain": "AppsManagementDomainModule",
+      "tool_set": "AppsManagementDomainTools",
+      "executor": "AppsManagementDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AppsManagementDomainTools.kt",
+      "source_sha": "0e5377bf490696593d50d4a4cf71f4ddade3d281",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:clearAppCache",
+      "name": "clearAppCache",
+      "domain": "AppsManagementDomainModule",
+      "tool_set": "AppsManagementDomainTools",
+      "executor": "AppsManagementDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AppsManagementDomainTools.kt",
+      "source_sha": "0e5377bf490696593d50d4a4cf71f4ddade3d281",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:startAnyActivity",
+      "name": "startAnyActivity",
+      "domain": "AppsManagementDomainModule",
+      "tool_set": "AppsManagementDomainTools",
+      "executor": "AppsManagementDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AppsManagementDomainTools.kt",
+      "source_sha": "0e5377bf490696593d50d4a4cf71f4ddade3d281",
+      "ordinal": 5
+    },
+    {
+      "id": "domain-tool:reorderTasks",
+      "name": "reorderTasks",
+      "domain": "AppsManagementDomainModule",
+      "tool_set": "AppsManagementDomainTools",
+      "executor": "AppsManagementDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AppsManagementDomainTools.kt",
+      "source_sha": "0e5377bf490696593d50d4a4cf71f4ddade3d281",
+      "ordinal": 6
+    },
+    {
+      "id": "domain-tool:requestInstallApp",
+      "name": "requestInstallApp",
+      "domain": "AppsManagementDomainModule",
+      "tool_set": "AppsManagementDomainTools",
+      "executor": "AppsManagementDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AppsManagementDomainTools.kt",
+      "source_sha": "0e5377bf490696593d50d4a4cf71f4ddade3d281",
+      "ordinal": 7
+    },
+    {
+      "id": "domain-tool:requestUninstallApp",
+      "name": "requestUninstallApp",
+      "domain": "AppsManagementDomainModule",
+      "tool_set": "AppsManagementDomainTools",
+      "executor": "AppsManagementDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AppsManagementDomainTools.kt",
+      "source_sha": "0e5377bf490696593d50d4a4cf71f4ddade3d281",
+      "ordinal": 8
+    },
+    {
+      "id": "domain-tool:launchFromBackground",
+      "name": "launchFromBackground",
+      "domain": "AppsManagementDomainModule",
+      "tool_set": "AppsManagementDomainTools",
+      "executor": "AppsManagementDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AppsManagementDomainTools.kt",
+      "source_sha": "0e5377bf490696593d50d4a4cf71f4ddade3d281",
+      "ordinal": 9
+    },
+    {
+      "id": "domain-tool:bleScan",
+      "name": "bleScan",
+      "domain": "BluetoothDomainModule",
+      "tool_set": "BluetoothDomainTools",
+      "executor": "BluetoothDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/BluetoothDomainTools.kt",
+      "source_sha": "d6cff655ee6a8c83a2abdc08da96d9c914e308be",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:bluetoothPair",
+      "name": "bluetoothPair",
+      "domain": "BluetoothDomainModule",
+      "tool_set": "BluetoothDomainTools",
+      "executor": "BluetoothDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/BluetoothDomainTools.kt",
+      "source_sha": "d6cff655ee6a8c83a2abdc08da96d9c914e308be",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:bluetoothUnpair",
+      "name": "bluetoothUnpair",
+      "domain": "BluetoothDomainModule",
+      "tool_set": "BluetoothDomainTools",
+      "executor": "BluetoothDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/BluetoothDomainTools.kt",
+      "source_sha": "d6cff655ee6a8c83a2abdc08da96d9c914e308be",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:bluetoothAdvertise",
+      "name": "bluetoothAdvertise",
+      "domain": "BluetoothDomainModule",
+      "tool_set": "BluetoothDomainTools",
+      "executor": "BluetoothDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/BluetoothDomainTools.kt",
+      "source_sha": "d6cff655ee6a8c83a2abdc08da96d9c914e308be",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:bluetoothAdapter",
+      "name": "bluetoothAdapter",
+      "domain": "BluetoothDomainModule",
+      "tool_set": "BluetoothDomainTools",
+      "executor": "BluetoothDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/BluetoothDomainTools.kt",
+      "source_sha": "d6cff655ee6a8c83a2abdc08da96d9c914e308be",
+      "ordinal": 5
+    },
+    {
+      "id": "domain-tool:callLogRead",
+      "name": "callLogRead",
+      "domain": "CallLogContactsDomainModule",
+      "tool_set": "CallLogContactsDomainTools",
+      "executor": "CallLogContactsDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/CallLogContactsDomainTools.kt",
+      "source_sha": "956384d9c67963a16362a890a37a343a068c044b",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:callLogWrite",
+      "name": "callLogWrite",
+      "domain": "CallLogContactsDomainModule",
+      "tool_set": "CallLogContactsDomainTools",
+      "executor": "CallLogContactsDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/CallLogContactsDomainTools.kt",
+      "source_sha": "956384d9c67963a16362a890a37a343a068c044b",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:contactsList",
+      "name": "contactsList",
+      "domain": "CallLogContactsDomainModule",
+      "tool_set": "CallLogContactsDomainTools",
+      "executor": "CallLogContactsDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/CallLogContactsDomainTools.kt",
+      "source_sha": "956384d9c67963a16362a890a37a343a068c044b",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:contactCreate",
+      "name": "contactCreate",
+      "domain": "CallLogContactsDomainModule",
+      "tool_set": "CallLogContactsDomainTools",
+      "executor": "CallLogContactsDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/CallLogContactsDomainTools.kt",
+      "source_sha": "956384d9c67963a16362a890a37a343a068c044b",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:contactsUpdate",
+      "name": "contactsUpdate",
+      "domain": "CallLogContactsDomainModule",
+      "tool_set": "CallLogContactsDomainTools",
+      "executor": "CallLogContactsDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/CallLogContactsDomainTools.kt",
+      "source_sha": "956384d9c67963a16362a890a37a343a068c044b",
+      "ordinal": 5
+    },
+    {
+      "id": "domain-tool:contactsDelete",
+      "name": "contactsDelete",
+      "domain": "CallLogContactsDomainModule",
+      "tool_set": "CallLogContactsDomainTools",
+      "executor": "CallLogContactsDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/CallLogContactsDomainTools.kt",
+      "source_sha": "956384d9c67963a16362a890a37a343a068c044b",
+      "ordinal": 6
+    },
+    {
+      "id": "domain-tool:contactPhoto",
+      "name": "contactPhoto",
+      "domain": "CallLogContactsDomainModule",
+      "tool_set": "CallLogContactsDomainTools",
+      "executor": "CallLogContactsDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/CallLogContactsDomainTools.kt",
+      "source_sha": "956384d9c67963a16362a890a37a343a068c044b",
+      "ordinal": 7
+    },
+    {
+      "id": "domain-tool:accountsList",
+      "name": "accountsList",
+      "domain": "CallLogContactsDomainModule",
+      "tool_set": "CallLogContactsDomainTools",
+      "executor": "CallLogContactsDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/CallLogContactsDomainTools.kt",
+      "source_sha": "956384d9c67963a16362a890a37a343a068c044b",
+      "ordinal": 8
+    },
+    {
+      "id": "domain-tool:cameraVideo",
+      "name": "cameraVideo",
+      "domain": "CameraAudioDomainModule",
+      "tool_set": "CameraAudioDomainTools",
+      "executor": "CameraAudioDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/CameraAudioDomainTools.kt",
+      "source_sha": "44bdc3bdfe76099132d0562f00c72a8eb6c0f6ac",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:cameraTorch",
+      "name": "cameraTorch",
+      "domain": "CameraAudioDomainModule",
+      "tool_set": "CameraAudioDomainTools",
+      "executor": "CameraAudioDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/CameraAudioDomainTools.kt",
+      "source_sha": "44bdc3bdfe76099132d0562f00c72a8eb6c0f6ac",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:audioRoute",
+      "name": "audioRoute",
+      "domain": "CameraAudioDomainModule",
+      "tool_set": "CameraAudioDomainTools",
+      "executor": "CameraAudioDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/CameraAudioDomainTools.kt",
+      "source_sha": "44bdc3bdfe76099132d0562f00c72a8eb6c0f6ac",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:listenStart",
+      "name": "listenStart",
+      "domain": "CameraAudioDomainModule",
+      "tool_set": "CameraAudioDomainTools",
+      "executor": "CameraAudioDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/CameraAudioDomainTools.kt",
+      "source_sha": "44bdc3bdfe76099132d0562f00c72a8eb6c0f6ac",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:listenStop",
+      "name": "listenStop",
+      "domain": "CameraAudioDomainModule",
+      "tool_set": "CameraAudioDomainTools",
+      "executor": "CameraAudioDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/CameraAudioDomainTools.kt",
+      "source_sha": "44bdc3bdfe76099132d0562f00c72a8eb6c0f6ac",
+      "ordinal": 5
+    },
+    {
+      "id": "domain-tool:powerControl",
+      "name": "powerControl",
+      "domain": "DevicePowerIntrospectDomainModule",
+      "tool_set": "DevicePowerIntrospectDomainTools",
+      "executor": "DevicePowerIntrospectDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/DevicePowerIntrospectDomainTools.kt",
+      "source_sha": "3657f58b88ba8db45273e9c6b61e6e3ecb217704",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:batteryDetail",
+      "name": "batteryDetail",
+      "domain": "DevicePowerIntrospectDomainModule",
+      "tool_set": "DevicePowerIntrospectDomainTools",
+      "executor": "DevicePowerIntrospectDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/DevicePowerIntrospectDomainTools.kt",
+      "source_sha": "3657f58b88ba8db45273e9c6b61e6e3ecb217704",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:readLogs",
+      "name": "readLogs",
+      "domain": "DevicePowerIntrospectDomainModule",
+      "tool_set": "DevicePowerIntrospectDomainTools",
+      "executor": "DevicePowerIntrospectDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/DevicePowerIntrospectDomainTools.kt",
+      "source_sha": "3657f58b88ba8db45273e9c6b61e6e3ecb217704",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:systemDump",
+      "name": "systemDump",
+      "domain": "DevicePowerIntrospectDomainModule",
+      "tool_set": "DevicePowerIntrospectDomainTools",
+      "executor": "DevicePowerIntrospectDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/DevicePowerIntrospectDomainTools.kt",
+      "source_sha": "3657f58b88ba8db45273e9c6b61e6e3ecb217704",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:factoryReset",
+      "name": "factoryReset",
+      "domain": "DevicePowerIntrospectDomainModule",
+      "tool_set": "DevicePowerIntrospectDomainTools",
+      "executor": "DevicePowerIntrospectDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/DevicePowerIntrospectDomainTools.kt",
+      "source_sha": "3657f58b88ba8db45273e9c6b61e6e3ecb217704",
+      "ordinal": 5
+    },
+    {
+      "id": "domain-tool:deviceReboot",
+      "name": "deviceReboot",
+      "domain": "DevicePowerIntrospectDomainModule",
+      "tool_set": "DevicePowerIntrospectDomainTools",
+      "executor": "DevicePowerIntrospectDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/DevicePowerIntrospectDomainTools.kt",
+      "source_sha": "3657f58b88ba8db45273e9c6b61e6e3ecb217704",
+      "ordinal": 6
+    },
+    {
+      "id": "domain-tool:deviceShutdown",
+      "name": "deviceShutdown",
+      "domain": "DevicePowerIntrospectDomainModule",
+      "tool_set": "DevicePowerIntrospectDomainTools",
+      "executor": "DevicePowerIntrospectDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/DevicePowerIntrospectDomainTools.kt",
+      "source_sha": "3657f58b88ba8db45273e9c6b61e6e3ecb217704",
+      "ordinal": 7
+    },
+    {
+      "id": "domain-tool:processLimit",
+      "name": "processLimit",
+      "domain": "DevicePowerIntrospectDomainModule",
+      "tool_set": "DevicePowerIntrospectDomainTools",
+      "executor": "DevicePowerIntrospectDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/DevicePowerIntrospectDomainTools.kt",
+      "source_sha": "3657f58b88ba8db45273e9c6b61e6e3ecb217704",
+      "ordinal": 8
+    },
+    {
+      "id": "domain-tool:diagnosticMode",
+      "name": "diagnosticMode",
+      "domain": "DiagnosticsDomainModule",
+      "tool_set": "DiagnosticsDomainTools",
+      "executor": "DiagnosticsDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/diagnostics/DiagnosticsDomainTools.kt",
+      "source_sha": "b9a81b3e7b84d0827cfbc079b3a50adaee0aafb9",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:factoryTest",
+      "name": "factoryTest",
+      "domain": "DiagnosticsDomainModule",
+      "tool_set": "DiagnosticsDomainTools",
+      "executor": "DiagnosticsDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/diagnostics/DiagnosticsDomainTools.kt",
+      "source_sha": "b9a81b3e7b84d0827cfbc079b3a50adaee0aafb9",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:smartDevices",
+      "name": "smartDevices",
+      "domain": "SmartHomeDomainModule",
+      "tool_set": "FabricToolDefinitions",
+      "executor": "FabricToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/FabricTools.kt",
+      "source_sha": "8c78e5f5254e3ed7dc6b83876e61f35e75ac8fb2",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:smartControl",
+      "name": "smartControl",
+      "domain": "SmartHomeDomainModule",
+      "tool_set": "FabricToolDefinitions",
+      "executor": "FabricToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/FabricTools.kt",
+      "source_sha": "8c78e5f5254e3ed7dc6b83876e61f35e75ac8fb2",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:smartState",
+      "name": "smartState",
+      "domain": "SmartHomeDomainModule",
+      "tool_set": "FabricToolDefinitions",
+      "executor": "FabricToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/FabricTools.kt",
+      "source_sha": "8c78e5f5254e3ed7dc6b83876e61f35e75ac8fb2",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:smartScene",
+      "name": "smartScene",
+      "domain": "SmartHomeDomainModule",
+      "tool_set": "FabricToolDefinitions",
+      "executor": "FabricToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/FabricTools.kt",
+      "source_sha": "8c78e5f5254e3ed7dc6b83876e61f35e75ac8fb2",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:smartCommission",
+      "name": "smartCommission",
+      "domain": "SmartHomeDomainModule",
+      "tool_set": "FabricToolDefinitions",
+      "executor": "FabricToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/FabricTools.kt",
+      "source_sha": "8c78e5f5254e3ed7dc6b83876e61f35e75ac8fb2",
+      "ordinal": 5
+    },
+    {
+      "id": "domain-tool:irDevices",
+      "name": "irDevices",
+      "domain": "IrDomainModule",
+      "tool_set": "IrToolDefinitions",
+      "executor": "IrToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/ir/IrTools.kt",
+      "source_sha": "7225981d7372f319f6473126a4a807dfa0645c29",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:irLearn",
+      "name": "irLearn",
+      "domain": "IrDomainModule",
+      "tool_set": "IrToolDefinitions",
+      "executor": "IrToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/ir/IrTools.kt",
+      "source_sha": "7225981d7372f319f6473126a4a807dfa0645c29",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:irImport",
+      "name": "irImport",
+      "domain": "IrDomainModule",
+      "tool_set": "IrToolDefinitions",
+      "executor": "IrToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/ir/IrTools.kt",
+      "source_sha": "7225981d7372f319f6473126a4a807dfa0645c29",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:tvDiscover",
+      "name": "tvDiscover",
+      "domain": "TvDomainModule",
+      "tool_set": "TvToolDefinitions",
+      "executor": "TvToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/tv/TvTools.kt",
+      "source_sha": "28e2a3e4c4c7fe99edc34015dcab54f29cc9e43d",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:tvPress",
+      "name": "tvPress",
+      "domain": "TvDomainModule",
+      "tool_set": "TvToolDefinitions",
+      "executor": "TvToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/tv/TvTools.kt",
+      "source_sha": "28e2a3e4c4c7fe99edc34015dcab54f29cc9e43d",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:tvLaunch",
+      "name": "tvLaunch",
+      "domain": "TvDomainModule",
+      "tool_set": "TvToolDefinitions",
+      "executor": "TvToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/tv/TvTools.kt",
+      "source_sha": "28e2a3e4c4c7fe99edc34015dcab54f29cc9e43d",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:tvType",
+      "name": "tvType",
+      "domain": "TvDomainModule",
+      "tool_set": "TvToolDefinitions",
+      "executor": "TvToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/tv/TvTools.kt",
+      "source_sha": "28e2a3e4c4c7fe99edc34015dcab54f29cc9e43d",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:networkState",
+      "name": "networkState",
+      "domain": "NetworkWifiDomainModule",
+      "tool_set": "NetworkWifiDomainTools",
+      "executor": "NetworkWifiDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/NetworkWifiDomainTools.kt",
+      "source_sha": "54c2c8bd5ad0bb24a50d24371d7b63aaec564da1",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:wifiInfo",
+      "name": "wifiInfo",
+      "domain": "NetworkWifiDomainModule",
+      "tool_set": "NetworkWifiDomainTools",
+      "executor": "NetworkWifiDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/NetworkWifiDomainTools.kt",
+      "source_sha": "54c2c8bd5ad0bb24a50d24371d7b63aaec564da1",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:wifiSetEnabled",
+      "name": "wifiSetEnabled",
+      "domain": "NetworkWifiDomainModule",
+      "tool_set": "NetworkWifiDomainTools",
+      "executor": "NetworkWifiDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/NetworkWifiDomainTools.kt",
+      "source_sha": "54c2c8bd5ad0bb24a50d24371d7b63aaec564da1",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:networkSetEnabled",
+      "name": "networkSetEnabled",
+      "domain": "NetworkWifiDomainModule",
+      "tool_set": "NetworkWifiDomainTools",
+      "executor": "NetworkWifiDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/NetworkWifiDomainTools.kt",
+      "source_sha": "54c2c8bd5ad0bb24a50d24371d7b63aaec564da1",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:wifiNearby",
+      "name": "wifiNearby",
+      "domain": "NetworkWifiDomainModule",
+      "tool_set": "NetworkWifiDomainTools",
+      "executor": "NetworkWifiDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/NetworkWifiDomainTools.kt",
+      "source_sha": "54c2c8bd5ad0bb24a50d24371d7b63aaec564da1",
+      "ordinal": 5
+    },
+    {
+      "id": "domain-tool:vpnControl",
+      "name": "vpnControl",
+      "domain": "NetworkWifiDomainModule",
+      "tool_set": "NetworkWifiDomainTools",
+      "executor": "NetworkWifiDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/NetworkWifiDomainTools.kt",
+      "source_sha": "54c2c8bd5ad0bb24a50d24371d7b63aaec564da1",
+      "ordinal": 6
+    },
+    {
+      "id": "domain-tool:ipsecTunnels",
+      "name": "ipsecTunnels",
+      "domain": "NetworkWifiDomainModule",
+      "tool_set": "NetworkWifiDomainTools",
+      "executor": "NetworkWifiDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/NetworkWifiDomainTools.kt",
+      "source_sha": "54c2c8bd5ad0bb24a50d24371d7b63aaec564da1",
+      "ordinal": 7
+    },
+    {
+      "id": "domain-tool:multicastLock",
+      "name": "multicastLock",
+      "domain": "NetworkWifiDomainModule",
+      "tool_set": "NetworkWifiDomainTools",
+      "executor": "NetworkWifiDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/NetworkWifiDomainTools.kt",
+      "source_sha": "54c2c8bd5ad0bb24a50d24371d7b63aaec564da1",
+      "ordinal": 8
+    },
+    {
+      "id": "domain-tool:mediaLibrary",
+      "name": "mediaLibrary",
+      "domain": "NfcMediaDomainModule",
+      "tool_set": "NfcMediaDomainTools",
+      "executor": "NfcMediaDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/NfcMediaDomainTools.kt",
+      "source_sha": "b6183aea981b0cc856ceadd0b98b1290430451ed",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:nfcRead",
+      "name": "nfcRead",
+      "domain": "NfcMediaDomainModule",
+      "tool_set": "NfcMediaDomainTools",
+      "executor": "NfcMediaDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/NfcMediaDomainTools.kt",
+      "source_sha": "b6183aea981b0cc856ceadd0b98b1290430451ed",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:nfcWrite",
+      "name": "nfcWrite",
+      "domain": "NfcMediaDomainModule",
+      "tool_set": "NfcMediaDomainTools",
+      "executor": "NfcMediaDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/NfcMediaDomainTools.kt",
+      "source_sha": "b6183aea981b0cc856ceadd0b98b1290430451ed",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:nfcTransactions",
+      "name": "nfcTransactions",
+      "domain": "NfcMediaDomainModule",
+      "tool_set": "NfcMediaDomainTools",
+      "executor": "NfcMediaDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/NfcMediaDomainTools.kt",
+      "source_sha": "b6183aea981b0cc856ceadd0b98b1290430451ed",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:notificationStream",
+      "name": "notificationStream",
+      "domain": "NotificationDomainModule",
+      "tool_set": "NotificationDomainTools",
+      "executor": "NotificationDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/notification/NotificationDomainTools.kt",
+      "source_sha": "cc12476c3527455a2e34796e23e30379a645f2c7",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:notificationWait",
+      "name": "notificationWait",
+      "domain": "NotificationDomainModule",
+      "tool_set": "NotificationDomainTools",
+      "executor": "NotificationDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/notification/NotificationDomainTools.kt",
+      "source_sha": "cc12476c3527455a2e34796e23e30379a645f2c7",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:notificationDismiss",
+      "name": "notificationDismiss",
+      "domain": "NotificationDomainModule",
+      "tool_set": "NotificationDomainTools",
+      "executor": "NotificationDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/notification/NotificationDomainTools.kt",
+      "source_sha": "cc12476c3527455a2e34796e23e30379a645f2c7",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:notificationAction",
+      "name": "notificationAction",
+      "domain": "NotificationDomainModule",
+      "tool_set": "NotificationDomainTools",
+      "executor": "NotificationDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/notification/NotificationDomainTools.kt",
+      "source_sha": "cc12476c3527455a2e34796e23e30379a645f2c7",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:accountToken",
+      "name": "accountToken",
+      "domain": "AccountCredentialsDomainModule",
+      "tool_set": "AccountCredentialsDomainTools",
+      "executor": "AccountCredentialsDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/AccountCredentialsDomainTools.kt",
+      "source_sha": "fd3d7070e506113804a8be2c3955543cd46bd1a1",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:permissionStatus",
+      "name": "permissionStatus",
+      "domain": "PermissionDomainModule",
+      "tool_set": "PermissionDomainTools",
+      "executor": "PermissionDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/PermissionDomainTools.kt",
+      "source_sha": "4eb992e33d923c9427ffe83810c5abb197962aea",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:permissionRequest",
+      "name": "permissionRequest",
+      "domain": "PermissionDomainModule",
+      "tool_set": "PermissionDomainTools",
+      "executor": "PermissionDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/PermissionDomainTools.kt",
+      "source_sha": "4eb992e33d923c9427ffe83810c5abb197962aea",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:permissionRoute",
+      "name": "permissionRoute",
+      "domain": "PermissionDomainModule",
+      "tool_set": "PermissionDomainTools",
+      "executor": "PermissionDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/PermissionDomainTools.kt",
+      "source_sha": "4eb992e33d923c9427ffe83810c5abb197962aea",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:injectInput",
+      "name": "injectInput",
+      "domain": "InputInjectionDomainModule",
+      "tool_set": "InputInjectionDomainTools",
+      "executor": "InputInjectionDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/InputInjectionDomainTools.kt",
+      "source_sha": "b65ce24eaff511b673d0a265f524560bad3c6ffe",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:locationWatch",
+      "name": "locationWatch",
+      "domain": "LocationDomainModule",
+      "tool_set": "LocationDomainTools",
+      "executor": "LocationDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/LocationDomainTools.kt",
+      "source_sha": "9fd4a724009a7bc8fad8c22558d0d3a876548460",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:locationHistory",
+      "name": "locationHistory",
+      "domain": "LocationDomainModule",
+      "tool_set": "LocationDomainTools",
+      "executor": "LocationDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/LocationDomainTools.kt",
+      "source_sha": "9fd4a724009a7bc8fad8c22558d0d3a876548460",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:photoLocation",
+      "name": "photoLocation",
+      "domain": "LocationDomainModule",
+      "tool_set": "LocationDomainTools",
+      "executor": "LocationDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/LocationDomainTools.kt",
+      "source_sha": "9fd4a724009a7bc8fad8c22558d0d3a876548460",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:phoneCall",
+      "name": "phoneCall",
+      "domain": "PhoneDomainModule",
+      "tool_set": "PhoneToolDefinitions",
+      "executor": "PhoneToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "source_sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:answerCall",
+      "name": "answerCall",
+      "domain": "PhoneDomainModule",
+      "tool_set": "PhoneToolDefinitions",
+      "executor": "PhoneToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "source_sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:endCall",
+      "name": "endCall",
+      "domain": "PhoneDomainModule",
+      "tool_set": "PhoneToolDefinitions",
+      "executor": "PhoneToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "source_sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:phoneState",
+      "name": "phoneState",
+      "domain": "PhoneDomainModule",
+      "tool_set": "PhoneToolDefinitions",
+      "executor": "PhoneToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "source_sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:phoneNumbers",
+      "name": "phoneNumbers",
+      "domain": "PhoneDomainModule",
+      "tool_set": "PhoneToolDefinitions",
+      "executor": "PhoneToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "source_sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "ordinal": 5
+    },
+    {
+      "id": "domain-tool:precisePhoneState",
+      "name": "precisePhoneState",
+      "domain": "PhoneDomainModule",
+      "tool_set": "PhoneToolDefinitions",
+      "executor": "PhoneToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "source_sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "ordinal": 6
+    },
+    {
+      "id": "domain-tool:outgoingCallWatch",
+      "name": "outgoingCallWatch",
+      "domain": "PhoneDomainModule",
+      "tool_set": "PhoneToolDefinitions",
+      "executor": "PhoneToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "source_sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "ordinal": 7
+    },
+    {
+      "id": "domain-tool:sipStatus",
+      "name": "sipStatus",
+      "domain": "PhoneDomainModule",
+      "tool_set": "PhoneToolDefinitions",
+      "executor": "PhoneToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "source_sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "ordinal": 8
+    },
+    {
+      "id": "domain-tool:registerCallAccount",
+      "name": "registerCallAccount",
+      "domain": "PhoneDomainModule",
+      "tool_set": "PhoneToolDefinitions",
+      "executor": "PhoneToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "source_sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "ordinal": 9
+    },
+    {
+      "id": "domain-tool:handoverCall",
+      "name": "handoverCall",
+      "domain": "PhoneDomainModule",
+      "tool_set": "PhoneToolDefinitions",
+      "executor": "PhoneToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "source_sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "ordinal": 10
+    },
+    {
+      "id": "domain-tool:smsRead",
+      "name": "smsRead",
+      "domain": "PhoneDomainModule",
+      "tool_set": "PhoneToolDefinitions",
+      "executor": "PhoneToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "source_sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "ordinal": 11
+    },
+    {
+      "id": "domain-tool:smsSend",
+      "name": "smsSend",
+      "domain": "PhoneDomainModule",
+      "tool_set": "PhoneToolDefinitions",
+      "executor": "PhoneToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "source_sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "ordinal": 12
+    },
+    {
+      "id": "domain-tool:smsWatch",
+      "name": "smsWatch",
+      "domain": "PhoneDomainModule",
+      "tool_set": "PhoneToolDefinitions",
+      "executor": "PhoneToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "source_sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "ordinal": 13
+    },
+    {
+      "id": "domain-tool:wapPush",
+      "name": "wapPush",
+      "domain": "PhoneDomainModule",
+      "tool_set": "PhoneToolDefinitions",
+      "executor": "PhoneToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "source_sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "ordinal": 14
+    },
+    {
+      "id": "domain-tool:cellBroadcasts",
+      "name": "cellBroadcasts",
+      "domain": "PhoneDomainModule",
+      "tool_set": "PhoneToolDefinitions",
+      "executor": "PhoneToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/phone/PhoneDomainTools.kt",
+      "source_sha": "0e3f0aedb2754997aa84326752d8127efc9dfdb7",
+      "ordinal": 15
+    },
+    {
+      "id": "domain-tool:captureOutput",
+      "name": "captureOutput",
+      "domain": "PrivilegedCaptureDomainModule",
+      "tool_set": "PrivilegedCaptureDomainTools",
+      "executor": "PrivilegedCaptureDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/PrivilegedCaptureDomainTools.kt",
+      "source_sha": "8006cc5233449f7a781533d7779ab7c039fab12b",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:captureVideoOutput",
+      "name": "captureVideoOutput",
+      "domain": "PrivilegedCaptureDomainModule",
+      "tool_set": "PrivilegedCaptureDomainTools",
+      "executor": "PrivilegedCaptureDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/PrivilegedCaptureDomainTools.kt",
+      "source_sha": "8006cc5233449f7a781533d7779ab7c039fab12b",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:captureSecureOutput",
+      "name": "captureSecureOutput",
+      "domain": "PrivilegedCaptureDomainModule",
+      "tool_set": "PrivilegedCaptureDomainTools",
+      "executor": "PrivilegedCaptureDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/PrivilegedCaptureDomainTools.kt",
+      "source_sha": "8006cc5233449f7a781533d7779ab7c039fab12b",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:sensorStream",
+      "name": "sensorStream",
+      "domain": "SensorsDomainModule",
+      "tool_set": "SensorsDomainTools",
+      "executor": "SensorsDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/SensorsDomainTools.kt",
+      "source_sha": "160e105f74b1ca38f238a1ea75c971464fb49022",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:bodySensors",
+      "name": "bodySensors",
+      "domain": "SensorsDomainModule",
+      "tool_set": "SensorsDomainTools",
+      "executor": "SensorsDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/SensorsDomainTools.kt",
+      "source_sha": "160e105f74b1ca38f238a1ea75c971464fb49022",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:backgroundHealth",
+      "name": "backgroundHealth",
+      "domain": "SensorsDomainModule",
+      "tool_set": "SensorsDomainTools",
+      "executor": "SensorsDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/SensorsDomainTools.kt",
+      "source_sha": "160e105f74b1ca38f238a1ea75c971464fb49022",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:activityRecognition",
+      "name": "activityRecognition",
+      "domain": "SensorsDomainModule",
+      "tool_set": "SensorsDomainTools",
+      "executor": "SensorsDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/SensorsDomainTools.kt",
+      "source_sha": "160e105f74b1ca38f238a1ea75c971464fb49022",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:uwbRange",
+      "name": "uwbRange",
+      "domain": "SensorsDomainModule",
+      "tool_set": "SensorsDomainTools",
+      "executor": "SensorsDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/senses/SensorsDomainTools.kt",
+      "source_sha": "160e105f74b1ca38f238a1ea75c971464fb49022",
+      "ordinal": 5
+    },
+    {
+      "id": "domain-tool:settingsWrite",
+      "name": "settingsWrite",
+      "domain": "SettingsControlDomainModule",
+      "tool_set": "SettingsControlDomainTools",
+      "executor": "SettingsControlDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/SettingsControlDomainTools.kt",
+      "source_sha": "f3d127705106f182a3c7aaf65782ab49080140c2",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:secureSettingsWrite",
+      "name": "secureSettingsWrite",
+      "domain": "SettingsControlDomainModule",
+      "tool_set": "SettingsControlDomainTools",
+      "executor": "SettingsControlDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/SettingsControlDomainTools.kt",
+      "source_sha": "f3d127705106f182a3c7aaf65782ab49080140c2",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:timeSet",
+      "name": "timeSet",
+      "domain": "SettingsControlDomainModule",
+      "tool_set": "SettingsControlDomainTools",
+      "executor": "SettingsControlDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/SettingsControlDomainTools.kt",
+      "source_sha": "f3d127705106f182a3c7aaf65782ab49080140c2",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:configurationChange",
+      "name": "configurationChange",
+      "domain": "SettingsControlDomainModule",
+      "tool_set": "SettingsControlDomainTools",
+      "executor": "SettingsControlDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/SettingsControlDomainTools.kt",
+      "source_sha": "f3d127705106f182a3c7aaf65782ab49080140c2",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:overlayCreate",
+      "name": "overlayCreate",
+      "domain": "SettingsControlDomainModule",
+      "tool_set": "SettingsControlDomainTools",
+      "executor": "SettingsControlDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/SettingsControlDomainTools.kt",
+      "source_sha": "f3d127705106f182a3c7aaf65782ab49080140c2",
+      "ordinal": 5
+    },
+    {
+      "id": "domain-tool:overlayRemove",
+      "name": "overlayRemove",
+      "domain": "SettingsControlDomainModule",
+      "tool_set": "SettingsControlDomainTools",
+      "executor": "SettingsControlDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/SettingsControlDomainTools.kt",
+      "source_sha": "f3d127705106f182a3c7aaf65782ab49080140c2",
+      "ordinal": 6
+    },
+    {
+      "id": "domain-tool:expandStatusBar",
+      "name": "expandStatusBar",
+      "domain": "SettingsControlDomainModule",
+      "tool_set": "SettingsControlDomainTools",
+      "executor": "SettingsControlDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/SettingsControlDomainTools.kt",
+      "source_sha": "f3d127705106f182a3c7aaf65782ab49080140c2",
+      "ordinal": 7
+    },
+    {
+      "id": "domain-tool:setWallpaper",
+      "name": "setWallpaper",
+      "domain": "SettingsControlDomainModule",
+      "tool_set": "SettingsControlDomainTools",
+      "executor": "SettingsControlDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/SettingsControlDomainTools.kt",
+      "source_sha": "f3d127705106f182a3c7aaf65782ab49080140c2",
+      "ordinal": 8
+    },
+    {
+      "id": "domain-tool:biometricAuth",
+      "name": "biometricAuth",
+      "domain": "SettingsControlDomainModule",
+      "tool_set": "SettingsControlDomainTools",
+      "executor": "SettingsControlDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/SettingsControlDomainTools.kt",
+      "source_sha": "f3d127705106f182a3c7aaf65782ab49080140c2",
+      "ordinal": 9
+    },
+    {
+      "id": "domain-tool:vibrate",
+      "name": "vibrate",
+      "domain": "SettingsControlDomainModule",
+      "tool_set": "SettingsControlDomainTools",
+      "executor": "SettingsControlDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/SettingsControlDomainTools.kt",
+      "source_sha": "f3d127705106f182a3c7aaf65782ab49080140c2",
+      "ordinal": 10
+    },
+    {
+      "id": "domain-tool:keepAwake",
+      "name": "keepAwake",
+      "domain": "SettingsControlDomainModule",
+      "tool_set": "SettingsControlDomainTools",
+      "executor": "SettingsControlDomainExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/permission/SettingsControlDomainTools.kt",
+      "source_sha": "f3d127705106f182a3c7aaf65782ab49080140c2",
+      "ordinal": 11
+    },
+    {
+      "id": "domain-tool:netHosts",
+      "name": "netHosts",
+      "domain": "NetworkDomainModule",
+      "tool_set": "NetworkToolDefinitions",
+      "executor": "NetworkToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkTools.kt",
+      "source_sha": "8db309feba5a6f04b8652dbfb87c825c6bf6d520",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:netProbe",
+      "name": "netProbe",
+      "domain": "NetworkDomainModule",
+      "tool_set": "NetworkToolDefinitions",
+      "executor": "NetworkToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkTools.kt",
+      "source_sha": "8db309feba5a6f04b8652dbfb87c825c6bf6d520",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:netEverything",
+      "name": "netEverything",
+      "domain": "NetworkDomainModule",
+      "tool_set": "NetworkToolDefinitions",
+      "executor": "NetworkToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkTools.kt",
+      "source_sha": "8db309feba5a6f04b8652dbfb87c825c6bf6d520",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:netRecon",
+      "name": "netRecon",
+      "domain": "NetworkDomainModule",
+      "tool_set": "NetworkReconToolDefinitions",
+      "executor": "NetworkReconExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkReconTools.kt",
+      "source_sha": "592ce4795ab1da7498297a789f80b4b7245ed9de",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:netDeepScan",
+      "name": "netDeepScan",
+      "domain": "NetworkDomainModule",
+      "tool_set": "NetworkReconToolDefinitions",
+      "executor": "NetworkReconExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkReconTools.kt",
+      "source_sha": "592ce4795ab1da7498297a789f80b4b7245ed9de",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:netMap",
+      "name": "netMap",
+      "domain": "NetworkDomainModule",
+      "tool_set": "NetworkMapToolDefinitions",
+      "executor": "NetworkMapExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkMapTools.kt",
+      "source_sha": "13e6024596204016dc961560f9e909c6be394780",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:netLook",
+      "name": "netLook",
+      "domain": "NetworkDomainModule",
+      "tool_set": "NetworkMapToolDefinitions",
+      "executor": "NetworkMapExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkMapTools.kt",
+      "source_sha": "13e6024596204016dc961560f9e909c6be394780",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:netName",
+      "name": "netName",
+      "domain": "NetworkDomainModule",
+      "tool_set": "NetworkMapToolDefinitions",
+      "executor": "NetworkMapExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkMapTools.kt",
+      "source_sha": "13e6024596204016dc961560f9e909c6be394780",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:netHistory",
+      "name": "netHistory",
+      "domain": "NetworkDomainModule",
+      "tool_set": "NetworkMapToolDefinitions",
+      "executor": "NetworkMapExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkMapTools.kt",
+      "source_sha": "13e6024596204016dc961560f9e909c6be394780",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:netUpnp",
+      "name": "netUpnp",
+      "domain": "NetworkDomainModule",
+      "tool_set": "NetworkControlToolDefinitions",
+      "executor": "NetworkControlExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkControlTools.kt",
+      "source_sha": "dbb7321ea4a7cbf1d72a510336b668a01e09580b",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:netDial",
+      "name": "netDial",
+      "domain": "NetworkDomainModule",
+      "tool_set": "NetworkControlToolDefinitions",
+      "executor": "NetworkControlExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkControlTools.kt",
+      "source_sha": "dbb7321ea4a7cbf1d72a510336b668a01e09580b",
+      "ordinal": 2
+    },
+    {
+      "id": "domain-tool:netWake",
+      "name": "netWake",
+      "domain": "NetworkDomainModule",
+      "tool_set": "NetworkControlToolDefinitions",
+      "executor": "NetworkControlExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkControlTools.kt",
+      "source_sha": "dbb7321ea4a7cbf1d72a510336b668a01e09580b",
+      "ordinal": 3
+    },
+    {
+      "id": "domain-tool:netAdapters",
+      "name": "netAdapters",
+      "domain": "NetworkDomainModule",
+      "tool_set": "NetworkControlToolDefinitions",
+      "executor": "NetworkControlExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkControlTools.kt",
+      "source_sha": "dbb7321ea4a7cbf1d72a510336b668a01e09580b",
+      "ordinal": 4
+    },
+    {
+      "id": "domain-tool:xboxDiscover",
+      "name": "xboxDiscover",
+      "domain": "NetworkDomainModule",
+      "tool_set": "XboxToolDefinitions",
+      "executor": "XboxToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/XboxTools.kt",
+      "source_sha": "84baab275acffacd638061f0b1b6c25ed98853df",
+      "ordinal": 1
+    },
+    {
+      "id": "domain-tool:xboxControl",
+      "name": "xboxControl",
+      "domain": "NetworkDomainModule",
+      "tool_set": "XboxToolDefinitions",
+      "executor": "XboxToolExecutor",
+      "source_path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/XboxTools.kt",
+      "source_sha": "84baab275acffacd638061f0b1b6c25ed98853df",
+      "ordinal": 2
+    }
+  ]
+}
