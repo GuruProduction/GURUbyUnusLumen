@@ -1,0 +1,88 @@
+{
+  "source_snapshot": "f8da3932d52933b0ea5943205198ed1812a5bd05",
+  "kind": "device_domain_inventory",
+  "batch": 4,
+  "registrations": [
+    {
+      "declared_objects": [
+        "NetworkToolDefinitions",
+        "NetworkDomainModule"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkTools.kt",
+      "sha": "8db309feba5a6f04b8652dbfb87c825c6bf6d520",
+      "definition_count": 3,
+      "names": [
+        "netHosts",
+        "netProbe",
+        "netEverything"
+      ],
+      "executors": [
+        "NetworkToolExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "NetworkReconToolDefinitions"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkReconTools.kt",
+      "sha": "592ce4795ab1da7498297a789f80b4b7245ed9de",
+      "definition_count": 2,
+      "names": [
+        "netRecon",
+        "netDeepScan"
+      ],
+      "executors": [
+        "NetworkReconExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "NetworkMapToolDefinitions"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkMapTools.kt",
+      "sha": "13e6024596204016dc961560f9e909c6be394780",
+      "definition_count": 4,
+      "names": [
+        "netMap",
+        "netLook",
+        "netName",
+        "netHistory"
+      ],
+      "executors": [
+        "NetworkMapExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "NetworkControlToolDefinitions"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/NetworkControlTools.kt",
+      "sha": "dbb7321ea4a7cbf1d72a510336b668a01e09580b",
+      "definition_count": 4,
+      "names": [
+        "netUpnp",
+        "netDial",
+        "netWake",
+        "netAdapters"
+      ],
+      "executors": [
+        "NetworkControlExecutor"
+      ]
+    },
+    {
+      "declared_objects": [
+        "XboxToolDefinitions"
+      ],
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/fabric/net/XboxTools.kt",
+      "sha": "84baab275acffacd638061f0b1b6c25ed98853df",
+      "definition_count": 2,
+      "names": [
+        "xboxDiscover",
+        "xboxControl"
+      ],
+      "executors": [
+        "XboxToolExecutor"
+      ]
+    }
+  ]
+}
