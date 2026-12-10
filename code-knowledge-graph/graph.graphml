@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <key id="label" for="node" attr.name="label" attr.type="string"/>
+  <key id="kind" for="node" attr.name="kind" attr.type="string"/>
+  <key id="area" for="node" attr.name="area" attr.type="string"/>
+  <key id="path" for="node" attr.name="path" attr.type="string"/>
+  <key id="summary" for="node" attr.name="summary" attr.type="string"/>
+  <key id="relation" for="edge" attr.name="relation" attr.type="string"/>
+  <key id="evidence" for="edge" attr.name="evidence" attr.type="string"/>
+  <graph id="GURU_CODE_KG" edgedefault="directed">
+    <node id="app_boot">
+      <data key="label">GuruApplication</data>
+      <data key="kind">bootstrap</data>
+      <data key="area">Android app</data>
+      <data key="path">GURUbeta-FULL/app/src/main/java/com/unuslumen/app/guru/GuruApplication.kt</data>
+      <data key="summary">Builds Koin graph, registers tool sets, starts brain/agent services and workers.</data>
+    </node>
+    <node id="tool_registration">
+      <data key="label">ToolRegistration</data>
+      <data key="kind">registry</data>
+      <data key="area">Tool runtime</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolRegistration.kt</data>
+      <data key="summary">Resolves ToolSetRegistration definitions and executors, then registers them.</data>
+    </node>
+    <node id="generated_registrations">
+      <data key="label">GeneratedToolRegistrations</data>
+      <data key="kind">registry_index</data>
+      <data key="area">Tool runtime</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolRegistration.kt</data>
+      <data key="summary">Concrete list of ToolSetRegistration implementations; source currently describes it as a manually maintained placeholder.</data>
+    </node>
+    <node id="tool_registry">
+      <data key="label">ToolRegistry</data>
+      <data key="kind">registry</data>
+      <data key="area">Tool runtime</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolRegistry.kt</data>
+      <data key="summary">In-memory registry of built-in tool definitions, executors and extractors.</data>
+    </node>
+    <node id="ai_repo">
+      <data key="label">AiRepositoryImpl</data>
+      <data key="kind">orchestrator</data>
+      <data key="area">Chat runtime</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/repository/AiRepositoryImpl.kt</data>
+      <data key="summary">Builds model tool descriptors and routes model tool calls.</data>
+    </node>
+    <node id="tool_dispatcher">
+      <data key="label">ToolDispatcher</data>
+      <data key="kind">enforcement_boundary</data>
+      <data key="area">Tool runtime</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolDispatcher.kt</data>
+      <data key="summary">Resolves tool names, checks Android permissions, repairs arguments, applies security policy, executes and records outcomes.</data>
+    </node>
+    <node id="guru_manager">
+      <data key="label">GuruToolRegistryManager</data>
+      <data key="kind">adapter</data>
+      <data key="area">Dynamic tools</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/GuruToolRegistryManager.kt</data>
+      <data key="summary">Projects approved DB-backed GURU tools into model descriptors/definitions and executes them.</data>
+    </node>
+    <node id="meta_executor">
+      <data key="label">MetaToolExecutor</data>
+      <data key="kind">executor</data>
+      <data key="area">Dynamic tools</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/MetaToolExecutor.kt</data>
+      <data key="summary">Implements defineTool/updateTool and tool inventory operations.</data>
+    </node>
+    <node id="tool_repo">
+      <data key="label">GuruToolRepositoryImpl</data>
+      <data key="kind">repository</data>
+      <data key="area">Dynamic tools</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/GuruToolRepositoryImpl.kt</data>
+      <data key="summary">Persists tool schemas/implementations and checks status/name/definition validity.</data>
+    </node>
+    <node id="dynamic_executor">
+      <data key="label">DynamicToolExecutor</data>
+      <data key="kind">executor</data>
+      <data key="area">Dynamic tools</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/DynamicToolExecutor.kt</data>
+      <data key="summary">Runs composed tools, shell commands and HTTP webhooks; nested compositions can call built-ins or stored GURU tools.</data>
+    </node>
+    <node id="tool_chain">
+      <data key="label">GuruToolChain</data>
+      <data key="kind">guard</data>
+      <data key="area">Dynamic tools</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/GuruToolChain.kt</data>
+      <data key="summary">Rejects recursive composition cycles and excessive nesting.</data>
+    </node>
+    <node id="tool_impl">
+      <data key="label">ToolImplementation</data>
+      <data key="kind">domain_model</data>
+      <data key="area">Dynamic tools</data>
+      <data key="path">GURUbeta-FULL/portal/domain/src/main/java/com/unuslumen/app/domain/model/GuruToolModels.kt</data>
+      <data key="summary">Tagged implementations: Composition, ShellCommand, Webhook.</data>
+    </node>
+    <node id="agent_authoring">
+      <data key="label">AgentAuthoringToolExecutor</data>
+      <data key="kind">executor</data>
+      <data key="area">Agents</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/AgentAuthoringToolExecutor.kt</data>
+      <data key="summary">create/edit/delete/enable/publish/search/schedule agent operations and grant validation.</data>
+    </node>
+    <node id="agent_definition">
+      <data key="label">GuruAgent</data>
+      <data key="kind">domain_model</data>
+      <data key="area">Agents</data>
+      <data key="path">GURUbeta-FULL/portal/domain/src/main/java/com/unuslumen/app/domain/model/GuruAgent.kt</data>
+      <data key="summary">Agent definition includes instructions, toolPermissions, skillIds, memoryScope, contextScope, budgets and autonomy.</data>
+    </node>
+    <node id="agent_repo">
+      <data key="label">GuruAgentRepositoryImpl</data>
+      <data key="kind">repository</data>
+      <data key="area">Agents</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/GuruAgentRepositoryImpl.kt</data>
+      <data key="summary">Persists local/synced/bundled agent definitions and versions; grantable tools are sourced from ToolRegistry.</data>
+    </node>
+    <node id="agent_runtime">
+      <data key="label">AgentRuntime</data>
+      <data key="kind">runtime</data>
+      <data key="area">Agents</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRuntime.kt</data>
+      <data key="summary">Spawns model-driven runs, builds prompts, enforces tool grants through ToolDispatcher, checkpoints and resumes.</data>
+    </node>
+    <node id="agent_memory">
+      <data key="label">AgentMemoryService</data>
+      <data key="kind">service</data>
+      <data key="area">Agents</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentMemoryService.kt</data>
+      <data key="summary">Applies agent read/write memory scope over BrainService and records retrieved candidates as run context.</data>
+    </node>
+    <node id="agent_ledger">
+      <data key="label">AgentRunLedger</data>
+      <data key="kind">event_ledger</data>
+      <data key="area">Agents</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRunLedger.kt</data>
+      <data key="summary">Transactional run/event/checkpoint history with protected snapshots and payloads.</data>
+    </node>
+    <node id="delegation">
+      <data key="label">AgentDelegationService</data>
+      <data key="kind">coordinator</data>
+      <data key="area">Agents</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentDelegationService.kt</data>
+      <data key="summary">Resolves delegation facts from stored runs/agents, applies policy and starts a child run with narrowed tools.</data>
+    </node>
+    <node id="supervisor">
+      <data key="label">AgentSupervisor</data>
+      <data key="kind">supervisor</data>
+      <data key="area">Agents</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentSupervisor.kt</data>
+      <data key="summary">Polls run-operation material, durably claims it and sends supervisory turns.</data>
+    </node>
+    <node id="project_agent">
+      <data key="label">ProjectAgentRepositoryImpl</data>
+      <data key="kind">runtime</data>
+      <data key="area">Agents</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/ProjectAgentRepositoryImpl.kt</data>
+      <data key="summary">Project-scoped agent execution path; AgentRunLedger source states it shares the same ledger contract.</data>
+    </node>
+    <node id="agent_run_store">
+      <data key="label">Room agent run/event/checkpoint tables</data>
+      <data key="kind">storage</data>
+      <data key="area">Agents</data>
+      <data key="path">GURUbeta-FULL/core/database</data>
+      <data key="summary">Durable run state, event sequence, checkpoint and parent-run relationships.</data>
+    </node>
+    <node id="skill_library_exec">
+      <data key="label">SkillLibraryToolExecutor</data>
+      <data key="kind">executor</data>
+      <data key="area">Skills</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SkillLibraryToolExecutor.kt</data>
+      <data key="summary">Browse/search/get/install remote skills and create/update/enable/disable/delete local skills.</data>
+    </node>
+    <node id="skill_authoring">
+      <data key="label">SkillAuthoring</data>
+      <data key="kind">validator</data>
+      <data key="area">Skills</data>
+      <data key="path">GURUbeta-FULL/portal/domain/src/main/java/com/unuslumen/app/domain/skills/SkillAuthoring.kt</data>
+      <data key="summary">Validates authored skill identity/body and every allowedTools name.</data>
+    </node>
+    <node id="luxify_repo">
+      <data key="label">LuxifyRepositoryImpl</data>
+      <data key="kind">repository</data>
+      <data key="area">Skills</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/luxify/LuxifyRepositoryImpl.kt</data>
+      <data key="summary">Combines bundled scanner results with Room rows and persists user/synced/dynamic skills.</data>
+    </node>
+    <node id="luxify_scanner">
+      <data key="label">LuxifyScanner</data>
+      <data key="kind">loader</data>
+      <data key="area">Skills</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/luxify/LuxifyScanner.kt</data>
+      <data key="summary">Loads bundled skill assets and user-created rows.</data>
+    </node>
+    <node id="luxify_parser">
+      <data key="label">LuxifyParser</data>
+      <data key="kind">parser</data>
+      <data key="area">Skills</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/luxify/LuxifyParser.kt</data>
+      <data key="summary">Parses skill frontmatter and body text into name/description/trigger/tools/body.</data>
+    </node>
+    <node id="luxify_registry">
+      <data key="label">LuxifyRegistry</data>
+      <data key="kind">registry</data>
+      <data key="area">Skills</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/luxify/LuxifyRegistry.kt</data>
+      <data key="summary">In-memory state flow of skills and enabled state.</data>
+    </node>
+    <node id="luxify_tool_exec">
+      <data key="label">LuxifyToolExecutor</data>
+      <data key="kind">executor</data>
+      <data key="area">Skills</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/LuxifyToolExecutor.kt</data>
+      <data key="summary">searchSkills searches metadata; useSkill returns the complete body and allowedTools.</data>
+    </node>
+    <node id="guru_luxify">
+      <data key="label">GuruLuxify.fullLuxifySection</data>
+      <data key="kind">prompt_helper</data>
+      <data key="area">Skills</data>
+      <data key="path">GURUbeta-FULL/portal/domain/src/main/java/com/unuslumen/app/domain/GuruLuxify.kt</data>
+      <data key="summary">Builds a system-prompt section listing active skills and directing useSkill/searchSkills; no caller was found in the source search.</data>
+    </node>
+    <node id="llm_util">
+      <data key="label">LLMUtil</data>
+      <data key="kind">prompt_builder</data>
+      <data key="area">Skills</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/LLMUtil.kt</data>
+      <data key="summary">System prompt builders accept activeSkills parameters but the inspected builders only append server prompt/date/time.</data>
+    </node>
+    <node id="skill_forge">
+      <data key="label">SkillForge</data>
+      <data key="kind">publisher_client</data>
+      <data key="area">Skills</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/skills/SkillForge.kt</data>
+      <data key="summary">Fetches skill manifest and per-slug payloads over TorEgress.</data>
+    </node>
+    <node id="skill_sync">
+      <data key="label">SkillLibrarySyncWorker</data>
+      <data key="kind">sync_worker</data>
+      <data key="area">Skills</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/skills/SkillLibrarySyncWorker.kt</data>
+      <data key="summary">Applies newer publisher versions and retracts publisher-owned synced rows without deleting local user/dynamic skills.</data>
+    </node>
+    <node id="skill_room_store">
+      <data key="label">Room Luxify rows</data>
+      <data key="kind">storage</data>
+      <data key="area">Skills</data>
+      <data key="path">GURUbeta-FULL/core/database/src/main/java/com/unuslumen/app/database/entity/LuxifyEntity.kt</data>
+      <data key="summary">Stores skill name, description, whenToUse, allowedTools, bodyMarkdown, source and enabled state.</data>
+    </node>
+    <node id="brain_service">
+      <data key="label">BrainService</data>
+      <data key="kind">facade</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/brain/BrainService.kt</data>
+      <data key="summary">Kotlin domain facade; memory facts are written/searched through Cerebrum JNI, not a Kotlin duplicate store.</data>
+    </node>
+    <node id="context_builder">
+      <data key="label">ContextBuilder</data>
+      <data key="kind">context_assembler</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/memory/ContextBuilder.kt</data>
+      <data key="summary">Builds a three-lane preamble: Cerebrum facts, Room messages, and Room tool_results.</data>
+    </node>
+    <node id="room_context_store">
+      <data key="label">Room messages + tool_results</data>
+      <data key="kind">storage</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/core/database</data>
+      <data key="summary">Raw chat messages and tool results remain in Room; they are not the Cerebrum fact store.</data>
+    </node>
+    <node id="brain_api">
+      <data key="label">CerebrumBrainApi</data>
+      <data key="kind">wire_adapter</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/brain/cerebrum/CerebrumBrainApi.kt</data>
+      <data key="summary">Serializes JSON frames, converts payload to hex, dispatches through CerebrumHost and maps results.</data>
+    </node>
+    <node id="cerebrum_host">
+      <data key="label">CerebrumHost</data>
+      <data key="kind">jni_host</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/brain/cerebrum/CerebrumHost.kt</data>
+      <data key="summary">Loads libcerebrum_android.so and exposes query/curate/retrieve/search/graph/consolidate frame constants.</data>
+    </node>
+    <node id="android_jni">
+      <data key="label">cerebrum-android JNI</data>
+      <data key="kind">native_bridge</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/cerebrum/cerebrum-android/src/lib.rs</data>
+      <data key="summary">Boots Rust brain, restores encrypted vault state, handles frames, and saves after successful mutations.</data>
+    </node>
+    <node id="server_handler">
+      <data key="label">cerebrum-server handler</data>
+      <data key="kind">frame_router</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs</data>
+      <data key="summary">Implements query, curate, retrieve, search, graph traversal and consolidation frame handlers.</data>
+    </node>
+    <node id="brain_state">
+      <data key="label">CerebrumState</data>
+      <data key="kind">runtime_state</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/cerebrum/cerebrum-server/src/state.rs</data>
+      <data key="summary">Owns context tree, graph views, query/dream/decay/episodic/event/prefetch/signature/DWM/lexical/embedding/policy/WAL/cache engines.</data>
+    </node>
+    <node id="core_model">
+      <data key="label">cerebrum-core</data>
+      <data key="kind">protocol_model</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/cerebrum/cerebrum-core/src/lib.rs</data>
+      <data key="summary">Defines memory IDs/entries, curation/query types, graph edge types, events, episodes and binary frame types.</data>
+    </node>
+    <node id="graph_store">
+      <data key="label">GraphStore</data>
+      <data key="kind">knowledge_graph</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/cerebrum/cerebrum-graph/src/lib.rs</data>
+      <data key="summary">Four graph views over one MemoryId space: semantic, temporal, causal and entity; has planner/traversal.</data>
+    </node>
+    <node id="curate_engine">
+      <data key="label">cerebrum-curate</data>
+      <data key="kind">curation_engine</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/cerebrum/cerebrum-curate/src/lib.rs</data>
+      <data key="summary">Context tree, atomic curation operations, lifecycle and cross-reference management.</data>
+    </node>
+    <node id="query_engine">
+      <data key="label">cerebrum-query</data>
+      <data key="kind">retrieval_engine</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/cerebrum/cerebrum-query/src/lib.rs</data>
+      <data key="summary">Query classification, routing, tiered retrieval and query plan execution.</data>
+    </node>
+    <node id="event_store">
+      <data key="label">cerebrum-events</data>
+      <data key="kind">event_store</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/cerebrum/cerebrum-events/src/lib.rs</data>
+      <data key="summary">Append-only memory event history, replay/revisions and enrichment.</data>
+    </node>
+    <node id="decay_engine">
+      <data key="label">cerebrum-decay</data>
+      <data key="kind">memory_lifecycle</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/cerebrum/cerebrum-decay/src/lib.rs</data>
+      <data key="summary">Buffer/episodic/semantic memory layers, strengthening, decay, promotion and archive.</data>
+    </node>
+    <node id="dream_engine">
+      <data key="label">cerebrum-dream</data>
+      <data key="kind">consolidator</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/cerebrum/cerebrum-dream/src/lib.rs</data>
+      <data key="summary">Merge, prune, deduplicate and semantic-upgrade operations over dream memory snapshots.</data>
+    </node>
+    <node id="embedding_engine">
+      <data key="label">EmbeddingEngine</data>
+      <data key="kind">embedding_index</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/cerebrum/cerebrum-embeddings/src/lib.rs</data>
+      <data key="summary">TF-IDF-style embedding state/search engine exists in CerebrumState; not used by the SEARCH frame handler inspected.</data>
+    </node>
+    <node id="persistence">
+      <data key="label">CerebrumPersistence</data>
+      <data key="kind">persistence</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/cerebrum/cerebrum-server/src/persistence.rs</data>
+      <data key="summary">Serializes/restores subsystem records as versioned vault records.</data>
+    </node>
+    <node id="vault">
+      <data key="label">EncryptedVault / VaultSession</data>
+      <data key="kind">encrypted_storage</data>
+      <data key="area">Cerebrum</data>
+      <data key="path">GURUbeta-FULL/cerebrum/cerebrum-crypto/src/vault.rs</data>
+      <data key="summary">File-level encrypted record IO and key-owning vault session.</data>
+    </node>
+    <node id="factory_cli">
+      <data key="label">factory CLI</data>
+      <data key="kind">developer_tooling</data>
+      <data key="area">Factory</data>
+      <data key="path">factory/src/cli/main.ts</data>
+      <data key="summary">Wires emulator/device commands, journeys, bundle replay, repair and fix commands.</data>
+    </node>
+    <node id="journey_runner">
+      <data key="label">runJourney</data>
+      <data key="kind">test_runner</data>
+      <data key="area">Factory</data>
+      <data key="path">factory/src/journeys/runner.ts</data>
+      <data key="summary">Executes scripted Android journeys and captures crashes/assertion failures into repro bundles.</data>
+    </node>
+    <node id="repair_lane">
+      <data key="label">prepareRepair / verifyFix</data>
+      <data key="kind">repair_gate</data>
+      <data key="area">Factory</data>
+      <data key="path">factory/src/lanes/repair.ts</data>
+      <data key="summary">Requires a recorded failure to reproduce before code changes; verifies the exact failure disappears after fix.</data>
+    </node>
+    <node id="fixer">
+      <data key="label">fixer propose/apply</data>
+      <data key="kind">code_agent</data>
+      <data key="area">Factory</data>
+      <data key="path">factory/src/agents/fixer.ts</data>
+      <data key="summary">Asks a model for whole-file edits only in stack-mapped/imported files, journals originals, runs Gradle tests and restores on failure.</data>
+    </node>
+    <edge id="e001" source="app_boot" target="tool_registration">
+      <data key="relation">registers_at_boot</data>
+      <data key="evidence">GURUbeta-FULL/app/src/main/java/com/unuslumen/app/guru/GuruApplication.kt:165-169</data>
+    </edge>
+    <edge id="e002" source="tool_registration" target="generated_registrations">
+      <data key="relation">iterates_registration_list</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolRegistration.kt:115-125,129-155</data>
+    </edge>
+    <edge id="e003" source="tool_registration" target="tool_registry">
+      <data key="relation">registers_definitions_and_executors</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolRegistration.kt:118-125</data>
+    </edge>
+    <edge id="e004" source="ai_repo" target="tool_registry">
+      <data key="relation">reads_builtin_definitions</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/repository/AiRepositoryImpl.kt:1090-1095</data>
+    </edge>
+    <edge id="e005" source="ai_repo" target="guru_manager">
+      <data key="relation">merges_dynamic_tool_descriptors</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/repository/AiRepositoryImpl.kt:1096-1118</data>
+    </edge>
+    <edge id="e006" source="ai_repo" target="tool_dispatcher">
+      <data key="relation">dispatches_builtin_calls_through</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/repository/AiRepositoryImpl.kt:1883-1890</data>
+    </edge>
+    <edge id="e007" source="ai_repo" target="guru_manager">
+      <data key="relation">direct_dynamic_execution_path_no_dispatcher</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/repository/AiRepositoryImpl.kt:1854-1872</data>
+    </edge>
+    <edge id="e008" source="guru_manager" target="tool_repo">
+      <data key="relation">loads_approved_definitions_and_tool_by_name</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/GuruToolRegistryManager.kt:39-70</data>
+    </edge>
+    <edge id="e009" source="meta_executor" target="tool_repo">
+      <data key="relation">validates_then_defines_or_updates</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/MetaToolExecutor.kt:34-54,79-115</data>
+    </edge>
+    <edge id="e010" source="tool_repo" target="dynamic_executor">
+      <data key="relation">executes_saved_tool</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/GuruToolRepositoryImpl.kt:143-158</data>
+    </edge>
+    <edge id="e011" source="tool_repo" target="tool_impl">
+      <data key="relation">serializes_implementation_variants</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/GuruToolRepositoryImpl.kt:304-339</data>
+    </edge>
+    <edge id="e012" source="dynamic_executor" target="tool_registry">
+      <data key="relation">composition_resolves_builtin_first</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/DynamicToolExecutor.kt:231-250</data>
+    </edge>
+    <edge id="e013" source="dynamic_executor" target="tool_repo">
+      <data key="relation">composition_falls_back_to_stored_tool</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/DynamicToolExecutor.kt:250-270</data>
+    </edge>
+    <edge id="e014" source="dynamic_executor" target="tool_chain">
+      <data key="relation">checks_nested_composition_cycles_and_depth</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/DynamicToolExecutor.kt:139-151,266-270</data>
+    </edge>
+    <edge id="e015" source="dynamic_executor" target="tool_impl">
+      <data key="relation">executes_composition_shell_or_webhook</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/DynamicToolExecutor.kt:112-115,292-350,398-438</data>
+    </edge>
+    <edge id="e016" source="tool_dispatcher" target="tool_registry">
+      <data key="relation">resolves_tool_and_executor</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolDispatcher.kt:136-185,287-302</data>
+    </edge>
+    <edge id="e017" source="tool_dispatcher" target="tool_registry">
+      <data key="relation">permission_repair_and_security_checks</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolDispatcher.kt:136-236</data>
+    </edge>
+    <edge id="e018" source="agent_authoring" target="agent_repo">
+      <data key="relation">creates_and_edits_agent_definitions</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/AgentAuthoringToolExecutor.kt:101-176,178-259</data>
+    </edge>
+    <edge id="e019" source="agent_repo" target="agent_definition">
+      <data key="relation">persists_grants_configuration_and_versions</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/GuruAgentRepositoryImpl.kt:120-177,278-314</data>
+    </edge>
+    <edge id="e020" source="agent_runtime" target="agent_repo">
+      <data key="relation">resolves_agent_and_run_definition</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRuntime.kt:526-643,1126-1128</data>
+    </edge>
+    <edge id="e021" source="agent_runtime" target="agent_memory">
+      <data key="relation">searches_scoped_memory_before_first_model_turn</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRuntime.kt:638-671</data>
+    </edge>
+    <edge id="e022" source="agent_memory" target="brain_service">
+      <data key="relation">searches_and_writes_agent_attributed_facts</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentMemoryService.kt:72-145,164-187</data>
+    </edge>
+    <edge id="e023" source="agent_runtime" target="tool_dispatcher">
+      <data key="relation">prepares_and_executes_run_tool_calls</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRuntime.kt:2472-2518,2587-2603</data>
+    </edge>
+    <edge id="e024" source="agent_runtime" target="tool_registry">
+      <data key="relation">derives_agent_tool_allowlist_from_registry</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRuntime.kt:2757-2787,2797-2898</data>
+    </edge>
+    <edge id="e025" source="agent_runtime" target="agent_ledger">
+      <data key="relation">records_run_events_and_checkpoints</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRuntime.kt:673-745,2472-2660</data>
+    </edge>
+    <edge id="e026" source="agent_ledger" target="agent_run_store">
+      <data key="relation">transactional_run_event_checkpoint_persistence</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRunLedger.kt:37-48,142-198,207-214</data>
+    </edge>
+    <edge id="e027" source="delegation" target="agent_runtime">
+      <data key="relation">starts_child_run_with_narrowed_tools</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentDelegationService.kt:78-120,133-152</data>
+    </edge>
+    <edge id="e028" source="supervisor" target="ai_repo">
+      <data key="relation">acts_on_run_events_via_supervisory_conversation</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentSupervisor.kt:213-279,454-497</data>
+    </edge>
+    <edge id="e029" source="project_agent" target="agent_ledger">
+      <data key="relation">shares_same_run_ledger_contract</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRunLedger.kt:20-24</data>
+    </edge>
+    <edge id="e030" source="agent_definition" target="agent_runtime">
+      <data key="relation">skill_ids_saved_but_runtime_capabilities_are_empty</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRuntime.kt:2757-2787</data>
+    </edge>
+    <edge id="e031" source="agent_definition" target="tool_registry">
+      <data key="relation">declared_agent_tools_are_resolved_against_registry</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/GuruAgentRepositoryImpl.kt:66-80</data>
+    </edge>
+    <edge id="e032" source="skill_library_exec" target="skill_authoring">
+      <data key="relation">validates_authored_skill_and_allowed_tools</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SkillLibraryToolExecutor.kt:214-239</data>
+    </edge>
+    <edge id="e033" source="skill_authoring" target="tool_registration">
+      <data key="relation">allowed_tools_checked_against_registered_definitions</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SkillLibraryToolExecutor.kt:219-229</data>
+    </edge>
+    <edge id="e034" source="skill_library_exec" target="luxify_repo">
+      <data key="relation">creates_updates_and_installs_skills</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SkillLibraryToolExecutor.kt:214-267,279-383</data>
+    </edge>
+    <edge id="e035" source="skill_library_exec" target="skill_forge">
+      <data key="relation">fetches_publisher_skill_payload</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SkillLibraryToolExecutor.kt:153-177,360-391</data>
+    </edge>
+    <edge id="e036" source="skill_sync" target="skill_forge">
+      <data key="relation">fetches_manifest_and_skill_versions</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/skills/SkillLibrarySyncWorker.kt:51-95,109-130</data>
+    </edge>
+    <edge id="e037" source="skill_sync" target="luxify_repo">
+      <data key="relation">installs_synced_rows_and_withdraws_retracted_rows</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/skills/SkillLibrarySyncWorker.kt:81-130</data>
+    </edge>
+    <edge id="e038" source="luxify_repo" target="luxify_scanner">
+      <data key="relation">loads_bundled_and_user_skill_sources</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/luxify/LuxifyRepositoryImpl.kt:28-47,50-58</data>
+    </edge>
+    <edge id="e039" source="luxify_scanner" target="luxify_parser">
+      <data key="relation">parses_bundled_skill_asset_content</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/luxify/LuxifyScanner.kt:18-45</data>
+    </edge>
+    <edge id="e040" source="luxify_parser" target="luxify_registry">
+      <data key="relation">parses_metadata_into_skill_records</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/luxify/LuxifyParser.kt:20-39</data>
+    </edge>
+    <edge id="e041" source="luxify_repo" target="skill_room_store">
+      <data key="relation">persists_user_and_synced_skill_rows</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/luxify/LuxifyRepositoryImpl.kt:60-76,133-165</data>
+    </edge>
+    <edge id="e042" source="luxify_tool_exec" target="luxify_repo">
+      <data key="relation">searches_skills_and_loads_skill_body</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/LuxifyToolExecutor.kt:17-36,39-57</data>
+    </edge>
+    <edge id="e043" source="guru_luxify" target="luxify_registry">
+      <data key="relation">builds_prompt_section_from_active_skills</data>
+      <data key="evidence">GURUbeta-FULL/portal/domain/src/main/java/com/unuslumen/app/domain/GuruLuxify.kt:10-52</data>
+    </edge>
+    <edge id="e044" source="llm_util" target="guru_luxify">
+      <data key="relation">NO_CALL_SITE_FOUND_ACTIVE_SKILLS_ARGUMENT_UNUSED</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/LLMUtil.kt:180-219</data>
+    </edge>
+    <edge id="e045" source="context_builder" target="brain_service">
+      <data key="relation">loads_fact_lane_from_cerebrum</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/memory/ContextBuilder.kt:16-24,73-104,139-160</data>
+    </edge>
+    <edge id="e046" source="context_builder" target="room_context_store">
+      <data key="relation">loads_message_and_tool_result_lanes_from_room</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/memory/ContextBuilder.kt:16-24,79-114</data>
+    </edge>
+    <edge id="e047" source="brain_service" target="brain_api">
+      <data key="relation">writes_and_reads_memory_via_cerebrum_api</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/brain/BrainService.kt:81-169,278-340</data>
+    </edge>
+    <edge id="e048" source="brain_api" target="cerebrum_host">
+      <data key="relation">encodes_frame_payload_then_calls_executeFrame</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/brain/cerebrum/CerebrumBrainApi.kt:207-214</data>
+    </edge>
+    <edge id="e049" source="cerebrum_host" target="android_jni">
+      <data key="relation">loads_native_library_and_declares_jni_entrypoints</data>
+      <data key="evidence">GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/brain/cerebrum/CerebrumHost.kt:34-61,343-348</data>
+    </edge>
+    <edge id="e050" source="android_jni" target="server_handler">
+      <data key="relation">dispatches_frames_to_handle_frame</data>
+      <data key="evidence">GURUbeta-FULL/cerebrum/cerebrum-android/src/lib.rs:34-37,244-266,617-666</data>
+    </edge>
+    <edge id="e051" source="server_handler" target="brain_state">
+      <data key="relation">routes_queries_mutations_and_consolidation_over_shared_state</data>
+      <data key="evidence">GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs:81-112,128-225,249-375,1576-1610</data>
+    </edge>
+    <edge id="e052" source="brain_state" target="core_model">
+      <data key="relation">instantiates_protocol_subsystems_using_core_types</data>
+      <data key="evidence">GURUbeta-FULL/cerebrum/cerebrum-server/src/state.rs:15-28,34-140</data>
+    </edge>
+    <edge id="e053" source="brain_state" target="graph_store">
+      <data key="relation">owns_four_graph_views_and_graph_planner</data>
+      <data key="evidence">GURUbeta-FULL/cerebrum/cerebrum-server/src/state.rs:23-28,34-140</data>
+    </edge>
+    <edge id="e054" source="server_handler" target="curate_engine">
+      <data key="relation">curate_frame_executes_atomic_context_tree_mutations</data>
+      <data key="evidence">GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs:249-375</data>
+    </edge>
+    <edge id="e055" source="server_handler" target="event_store">
+      <data key="relation">curation_add_pipeline_appends_immutable_memory_events</data>
+      <data key="evidence">GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs:484-560</data>
+    </edge>
+    <edge id="e056" source="server_handler" target="graph_store">
+      <data key="relation">curation_pipeline_builds_semantic_and_entity_edges</data>
+      <data key="evidence">GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs:911-993</data>
+    </edge>
+    <edge id="e057" source="server_handler" target="query_engine">
+      <data key="relation">query_frame_classifies_and_executes_query_plan</data>
+      <data key="evidence">GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs:128-225</data>
+    </edge>
+    <edge id="e058" source="server_handler" target="graph_store">
+      <data key="relation">query_frame_retrieves_graph_neighbours; graph_traverse_uses_planner</data>
+      <data key="evidence">GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs:128-225,1533-1554</data>
+    </edge>
+    <edge id="e059" source="server_handler" target="decay_engine">
+      <data key="relation">search_hits_strengthen_access; consolidate_runs_decay</data>
+      <data key="evidence">GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs:1371-1532,1576-1590</data>
+    </edge>
+    <edge id="e060" source="server_handler" target="dream_engine">
+      <data key="relation">consolidation_rebuilds_dream_snapshot_and_applies_merge_dedup</data>
+      <data key="evidence">GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs:1576-1830</data>
+    </edge>
+    <edge id="e061" source="brain_state" target="embedding_engine">
+      <data key="relation">owns_embedding_engine_for_query_subsystem</data>
+      <data key="evidence">GURUbeta-FULL/cerebrum/cerebrum-server/src/state.rs:34-85</data>
+    </edge>
+    <edge id="e062" source="server_handler" target="embedding_engine">
+      <data key="relation">SEARCH handler does not call embedding engine; BM25 is primary and signatures only boost lexical hits</data>
+      <data key="evidence">GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs:1371-1532</data>
+    </edge>
+    <edge id="e063" source="android_jni" target="persistence">
+      <data key="relation">restores_vault_state_and_saves_after_mutations</data>
+      <data key="evidence">GURUbeta-FULL/cerebrum/cerebrum-android/src/lib.rs:34-37,391-467,660-666</data>
+    </edge>
+    <edge id="e064" source="persistence" target="vault">
+      <data key="relation">writes_and_restores_subsystem_records_through_encrypted_vault</data>
+      <data key="evidence">GURUbeta-FULL/cerebrum/cerebrum-server/src/persistence.rs:74-174,302-390</data>
+    </edge>
+    <edge id="e065" source="graph_store" target="graph_store">
+      <data key="relation">contains_semantic_temporal_causal_entity_views</data>
+      <data key="evidence">GURUbeta-FULL/cerebrum/cerebrum-graph/src/lib.rs:843-884,1027-1085</data>
+    </edge>
+    <edge id="e066" source="factory_cli" target="journey_runner">
+      <data key="relation">runs_device_journeys_and_writes_failure_bundles</data>
+      <data key="evidence">factory/src/cli/main.ts:148-190</data>
+    </edge>
+    <edge id="e067" source="factory_cli" target="repair_lane">
+      <data key="relation">exposes_prepare_repair_and_verify_commands</data>
+      <data key="evidence">factory/src/cli/main.ts:12-15,201-215</data>
+    </edge>
+    <edge id="e068" source="journey_runner" target="repair_lane">
+      <data key="relation">journey_failure_bundle_becomes_repair_input</data>
+      <data key="evidence">factory/src/journeys/runner.ts:46-190</data>
+    </edge>
+    <edge id="e069" source="repair_lane" target="fixer">
+      <data key="relation">only_sends_fix_agent_after_failure_reproduces</data>
+      <data key="evidence">factory/src/lanes/repair.ts:117-183,227-262</data>
+    </edge>
+    <edge id="e070" source="fixer" target="journey_runner">
+      <data key="relation">applied_fix_must_pass_gradle_tests_then_replay_verification</data>
+      <data key="evidence">factory/src/agents/fixer.ts:222-358</data>
+    </edge>
+  </graph>
+</graphml>

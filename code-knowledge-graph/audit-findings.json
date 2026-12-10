@@ -1,0 +1,168 @@
+{
+  "schema": "guru-code-audit-findings/v1",
+  "repository": "GuruProduction/GURUbyUnusLumen",
+  "source_snapshot": "366208c8799d39cd5ec3921dd85a3d418e93810b",
+  "branch": "audit/code-knowledge-graph",
+  "method": "Kotlin, Rust and TypeScript implementation files only; Markdown documentation was excluded as an evidence source.",
+  "execution_note": "Static source audit only. No Gradle build, Rust test suite, emulator journey or live runtime test was run in this session.",
+  "findings": [
+    {
+      "id": "F-01",
+      "severity": "HIGH",
+      "title": "GURU-defined tool calls bypass the central ToolDispatcher in the main chat route",
+      "status": "verified_from_source",
+      "detail": "AiRepositoryImpl branches on isGuruTool and calls GuruToolRegistryManager.executeGuruTool directly. Built-in calls use ToolDispatcher.dispatchStreaming. ToolDispatcher.prepare is where Android permission checks, argument repair and ToolSecurityPolicy.check run. The dynamic route therefore does not pass through that common enforcement boundary. DynamicToolExecutor supports shell commands and webhooks, so this is a material boundary difference.",
+      "evidence": [
+        {
+          "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/repository/AiRepositoryImpl.kt",
+          "lines": "1854-1872"
+        },
+        {
+          "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolDispatcher.kt",
+          "lines": "136-236"
+        },
+        {
+          "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/DynamicToolExecutor.kt",
+          "lines": "112-115,292-350,398-438"
+        }
+      ]
+    },
+    {
+      "id": "F-02",
+      "severity": "HIGH",
+      "title": "A newly defined GURU tool is persisted live, not held for a human approval step",
+      "status": "verified_from_source",
+      "detail": "MetaToolExecutor validates and calls defineTool. GuruToolRepositoryImpl writes ToolStatus.APPROVED on the first insert. GuruApplication also flips legacy PENDING rows to approved at boot. This means the approval state is not an independent human review gate for a newly created shell/webhook/composition tool.",
+      "evidence": [
+        {
+          "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/MetaToolExecutor.kt",
+          "lines": "34-54"
+        },
+        {
+          "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/GuruToolRepositoryImpl.kt",
+          "lines": "49-69"
+        },
+        {
+          "path": "GURUbeta-FULL/app/src/main/java/com/unuslumen/app/guru/GuruApplication.kt",
+          "lines": "169-181"
+        }
+      ]
+    },
+    {
+      "id": "F-03",
+      "severity": "MEDIUM",
+      "title": "Agent skill IDs are persisted but the agent runtime advertises zero available skills",
+      "status": "verified_from_source",
+      "detail": "GuruAgent carries skillIds and GuruAgentRepositoryImpl persists them. AgentRuntime.runtimeCapabilities explicitly sets availableSkills to emptySet and states that no skill registry is reachable from the runtime. Agent configurations that declare skills therefore cannot resolve them through this runtime capability path.",
+      "evidence": [
+        {
+          "path": "GURUbeta-FULL/portal/domain/src/main/java/com/unuslumen/app/domain/model/GuruAgent.kt",
+          "lines": "definition fields including skillIds"
+        },
+        {
+          "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/GuruAgentRepositoryImpl.kt",
+          "lines": "120-160,480-519"
+        },
+        {
+          "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRuntime.kt",
+          "lines": "2757-2787"
+        }
+      ]
+    },
+    {
+      "id": "F-04",
+      "severity": "MEDIUM",
+      "title": "Agent tool grants are resolved against ToolRegistry, not the DB-backed GURU tool catalogue",
+      "status": "verified_from_source",
+      "detail": "AgentRuntime.allowedTools resolves each granted name via toolRegistry.getDefinition; GuruAgentRepositoryImpl.grantableTools is also sourced from ToolRegistry. The main chat path separately merges DB-backed GURU tool descriptors via GuruToolRegistryManager. The two capability catalogues are not unified, so a GURU-defined tool available to main chat is not represented as a grantable agent tool on this path.",
+      "evidence": [
+        {
+          "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRuntime.kt",
+          "lines": "2797-2898"
+        },
+        {
+          "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/GuruAgentRepositoryImpl.kt",
+          "lines": "66-80"
+        },
+        {
+          "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/repository/AiRepositoryImpl.kt",
+          "lines": "1090-1118"
+        }
+      ]
+    },
+    {
+      "id": "F-05",
+      "severity": "MEDIUM",
+      "title": "Skill allowedTools validation only recognizes registered ToolSet definitions",
+      "status": "verified_from_source",
+      "detail": "SkillLibraryToolExecutor builds knownTools from ToolRegistration.allDefinitions before calling SkillAuthoring.validate. DB-backed GURU-defined tools are sourced separately through GuruToolRepositoryImpl/GuruToolRegistryManager, so custom tools are outside the allowedTools name check.",
+      "evidence": [
+        {
+          "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SkillLibraryToolExecutor.kt",
+          "lines": "214-229"
+        },
+        {
+          "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolRegistration.kt",
+          "lines": "115-125"
+        }
+      ]
+    },
+    {
+      "id": "F-06",
+      "severity": "MEDIUM",
+      "title": "The active-skill prompt helper appears disconnected from the current prompt builder",
+      "status": "static_callsite_gap",
+      "detail": "GuruLuxify.fullLuxifySection constructs the active-skills prompt section. The inspected LLMUtil system-prompt builders accept activeSkills but do not use the parameter; repository-wide code search returned the helper declaration without a call site. This is a strong static indication of an orphaned prompt path, not proof against reflection or generated code.",
+      "evidence": [
+        {
+          "path": "GURUbeta-FULL/portal/domain/src/main/java/com/unuslumen/app/domain/GuruLuxify.kt",
+          "lines": "8-53"
+        },
+        {
+          "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/LLMUtil.kt",
+          "lines": "180-219"
+        }
+      ]
+    },
+    {
+      "id": "F-07",
+      "severity": "INFO",
+      "title": "Cerebrum SEARCH is BM25-primary, with signatures only boosting lexical candidates",
+      "status": "verified_from_source",
+      "detail": "The SEARCH frame ranks BM25 lexical hits, adds signature/DWM candidates only as a boost when those IDs also occur in the lexical result set, then drops signature-only candidates. EmbeddingEngine exists in CerebrumState but is not called by this SEARCH handler. Do not equate this endpoint with unrestricted vector-semantic retrieval; the separate QUERY frame also adds graph neighbours and QueryEngine planning.",
+      "evidence": [
+        {
+          "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs",
+          "lines": "1371-1532,128-225"
+        },
+        {
+          "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/state.rs",
+          "lines": "34-85"
+        }
+      ]
+    },
+    {
+      "id": "F-08",
+      "severity": "MEDIUM",
+      "title": "ToolSet registration index is currently a hand-maintained list despite its generated name",
+      "status": "verified_from_source",
+      "detail": "ToolRegistration describes KSP discovery, but GeneratedToolRegistrations in the same source file says it is a manually maintained placeholder until KSP is configured and lists registrations explicitly. Adding a ToolSetRegistration alone does not prove it will enter the runtime registry.",
+      "evidence": [
+        {
+          "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolRegistration.kt",
+          "lines": "80-90,129-155"
+        }
+      ]
+    }
+  ],
+  "verified_architecture": [
+    "Android app boot registers built-in ToolSetRegistration entries into ToolRegistry.",
+    "Main chat advertises built-in and DB-backed GURU-defined tools through separate descriptor paths.",
+    "AgentRuntime runs agents through ToolDispatcher and writes run/event/checkpoint state through AgentRunLedger.",
+    "AgentMemoryService scopes reads/writes over BrainService and records retrieved context candidates.",
+    "Skill storage combines bundled asset parsing, Room-backed user/synced/dynamic rows and publisher sync through SkillForge.",
+    "Cerebrum is a Rust process behind JNI, with a shared state containing curation, four graph views, retrieval, event, decay, dream and persistence subsystems.",
+    "ContextBuilder treats Cerebrum facts separately from Room chat messages and tool results.",
+    "Factory is a TypeScript developer test/repair lane: journey capture, repro bundles, reproduce-before-edit gate, constrained model patch, Gradle tests and replay verification."
+  ]
+}

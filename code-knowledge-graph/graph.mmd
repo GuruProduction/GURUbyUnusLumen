@@ -1,0 +1,75 @@
+flowchart LR
+  subgraph APP["Android app + tool runtime"]
+    BOOT["GuruApplication"] --> REG["ToolRegistration"]
+    REG --> LIST["GeneratedToolRegistrations"]
+    REG --> TR["ToolRegistry"]
+    AI["AiRepositoryImpl"] --> TR
+    AI -->|builtin calls| DISP["ToolDispatcher"]
+    AI -->|direct executeGuruTool path| GM["GuruToolRegistryManager"]
+    GM --> GTR["GuruToolRepositoryImpl"]
+    META["MetaToolExecutor"] --> GTR
+    GTR --> DYN["DynamicToolExecutor"]
+    DYN -->|composition| TR
+    DYN -->|nested GURU tool| GTR
+    DYN --> CHAIN["GuruToolChain"]
+    DISP -->|permission + repair + policy| TR
+  end
+
+  subgraph AGENTS["Agent runtime"]
+    AUTHOR["AgentAuthoringToolExecutor"] --> AR["GuruAgentRepositoryImpl"]
+    AR --> DEF["GuruAgent definition"]
+    DEF --> RT["AgentRuntime"]
+    RT -->|scoped recall| AMS["AgentMemoryService"]
+    AMS --> BS["BrainService"]
+    RT -->|prepare / execute| DISP
+    RT --> LEDGER["AgentRunLedger"]
+    DELEG["AgentDelegationService"] -->|child run + narrowed grants| RT
+    SUP["AgentSupervisor"] --> AI
+    PRJ["ProjectAgentRepositoryImpl"] --> LEDGER
+    DEF -.->|skillIds stored; runtime availableSkills empty| RT
+  end
+
+  subgraph SKILLS["Skill subsystem"]
+    SL["SkillLibraryToolExecutor"] --> VALID["SkillAuthoring"]
+    VALID -->|known names from| REG
+    SL --> LUX["LuxifyRepositoryImpl"]
+    LUX --> SCAN["LuxifyScanner"]
+    SCAN --> PARSE["LuxifyParser"]
+    PARSE --> LREG["LuxifyRegistry"]
+    LUX --> LSTORE[("Room Luxify rows")]
+    LEXEC["LuxifyToolExecutor: useSkill/searchSkills"] --> LUX
+    SYNC["SkillLibrarySyncWorker"] --> FORGE["SkillForge publisher client"]
+    SYNC --> LUX
+    PROMPT["GuruLuxify prompt helper"] -.->|no call site found| LLM["LLMUtil prompt builders"]
+  end
+
+  subgraph BRAIN["Cerebrum memory + knowledge graph"]
+    CTX["ContextBuilder"] -->|facts| BS
+    CTX -->|messages + tool results| ROOM[("Room chat/tool-result rows")]
+    BS --> API["CerebrumBrainApi"]
+    API --> HOST["CerebrumHost"]
+    HOST --> JNI["cerebrum-android JNI"]
+    JNI --> HANDLER["cerebrum-server handler"]
+    HANDLER --> STATE["CerebrumState"]
+    STATE --> CURATE["ContextTree / curation"]
+    STATE --> GRAPH["GraphStore: semantic / temporal / causal / entity"]
+    STATE --> QUERY["QueryEngine"]
+    STATE --> EVENTS["EventStore"]
+    STATE --> DECAY["DecayEngine"]
+    STATE --> DREAM["DreamEngine"]
+    STATE --> EMBED["EmbeddingEngine"]
+    JNI --> PERSIST["CerebrumPersistence"]
+    PERSIST --> VAULT[("EncryptedVault")]
+  end
+
+  subgraph FACTORY["TypeScript developer factory"]
+    CLI["factory CLI"] --> JOURNEY["runJourney"]
+    JOURNEY --> REPAIR["prepareRepair / verifyFix"]
+    REPAIR --> FIXER["model fixer"]
+    FIXER -->|Gradle tests + replay required| JOURNEY
+  end
+
+  classDef risk fill:#ffe9e9,stroke:#c33,color:#600;
+  class GM,DYN risk;
+
+  %% Red nodes indicate the dynamic tool route whose execution path bypasses ToolDispatcher.

@@ -1,0 +1,1284 @@
+{
+  "schema": "guru-code-knowledge-graph/v1",
+  "repository": "GuruProduction/GURUbyUnusLumen",
+  "source_snapshot": "366208c8799d39cd5ec3921dd85a3d418e93810b",
+  "branch": "audit/code-knowledge-graph",
+  "audit_mode": "static source inspection",
+  "excluded_inputs": [
+    "README and other Markdown documentation files"
+  ],
+  "scope": "Verified core runtime paths across Android Kotlin, Rust Cerebrum, and TypeScript Factory. This is a connected system graph, not a claim that every leaf UI/adapter file was exhaustively modelled.",
+  "node_count": 56,
+  "edge_count": 70,
+  "nodes": [
+    {
+      "id": "app_boot",
+      "label": "GuruApplication",
+      "kind": "bootstrap",
+      "area": "Android app",
+      "path": "GURUbeta-FULL/app/src/main/java/com/unuslumen/app/guru/GuruApplication.kt",
+      "lines": "100-225",
+      "summary": "Builds Koin graph, registers tool sets, starts brain/agent services and workers."
+    },
+    {
+      "id": "tool_registration",
+      "label": "ToolRegistration",
+      "kind": "registry",
+      "area": "Tool runtime",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolRegistration.kt",
+      "lines": "80-125",
+      "summary": "Resolves ToolSetRegistration definitions and executors, then registers them."
+    },
+    {
+      "id": "generated_registrations",
+      "label": "GeneratedToolRegistrations",
+      "kind": "registry_index",
+      "area": "Tool runtime",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolRegistration.kt",
+      "lines": "129-155",
+      "summary": "Concrete list of ToolSetRegistration implementations; source currently describes it as a manually maintained placeholder."
+    },
+    {
+      "id": "tool_registry",
+      "label": "ToolRegistry",
+      "kind": "registry",
+      "area": "Tool runtime",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolRegistry.kt",
+      "summary": "In-memory registry of built-in tool definitions, executors and extractors."
+    },
+    {
+      "id": "ai_repo",
+      "label": "AiRepositoryImpl",
+      "kind": "orchestrator",
+      "area": "Chat runtime",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/repository/AiRepositoryImpl.kt",
+      "lines": "1088-1120,1837-1940",
+      "summary": "Builds model tool descriptors and routes model tool calls."
+    },
+    {
+      "id": "tool_dispatcher",
+      "label": "ToolDispatcher",
+      "kind": "enforcement_boundary",
+      "area": "Tool runtime",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolDispatcher.kt",
+      "lines": "38-45,136-239,255-302",
+      "summary": "Resolves tool names, checks Android permissions, repairs arguments, applies security policy, executes and records outcomes."
+    },
+    {
+      "id": "guru_manager",
+      "label": "GuruToolRegistryManager",
+      "kind": "adapter",
+      "area": "Dynamic tools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/GuruToolRegistryManager.kt",
+      "lines": "39-78,83-117",
+      "summary": "Projects approved DB-backed GURU tools into model descriptors/definitions and executes them."
+    },
+    {
+      "id": "meta_executor",
+      "label": "MetaToolExecutor",
+      "kind": "executor",
+      "area": "Dynamic tools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/MetaToolExecutor.kt",
+      "lines": "22-55,79-121",
+      "summary": "Implements defineTool/updateTool and tool inventory operations."
+    },
+    {
+      "id": "tool_repo",
+      "label": "GuruToolRepositoryImpl",
+      "kind": "repository",
+      "area": "Dynamic tools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/GuruToolRepositoryImpl.kt",
+      "lines": "39-69,143-178,200-289",
+      "summary": "Persists tool schemas/implementations and checks status/name/definition validity."
+    },
+    {
+      "id": "dynamic_executor",
+      "label": "DynamicToolExecutor",
+      "kind": "executor",
+      "area": "Dynamic tools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/DynamicToolExecutor.kt",
+      "lines": "95-115,131-270,292-438",
+      "summary": "Runs composed tools, shell commands and HTTP webhooks; nested compositions can call built-ins or stored GURU tools."
+    },
+    {
+      "id": "tool_chain",
+      "label": "GuruToolChain",
+      "kind": "guard",
+      "area": "Dynamic tools",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/GuruToolChain.kt",
+      "lines": "33-71",
+      "summary": "Rejects recursive composition cycles and excessive nesting."
+    },
+    {
+      "id": "tool_impl",
+      "label": "ToolImplementation",
+      "kind": "domain_model",
+      "area": "Dynamic tools",
+      "path": "GURUbeta-FULL/portal/domain/src/main/java/com/unuslumen/app/domain/model/GuruToolModels.kt",
+      "summary": "Tagged implementations: Composition, ShellCommand, Webhook."
+    },
+    {
+      "id": "agent_authoring",
+      "label": "AgentAuthoringToolExecutor",
+      "kind": "executor",
+      "area": "Agents",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/AgentAuthoringToolExecutor.kt",
+      "lines": "34-94,101-176,824-840",
+      "summary": "create/edit/delete/enable/publish/search/schedule agent operations and grant validation."
+    },
+    {
+      "id": "agent_definition",
+      "label": "GuruAgent",
+      "kind": "domain_model",
+      "area": "Agents",
+      "path": "GURUbeta-FULL/portal/domain/src/main/java/com/unuslumen/app/domain/model/GuruAgent.kt",
+      "summary": "Agent definition includes instructions, toolPermissions, skillIds, memoryScope, contextScope, budgets and autonomy."
+    },
+    {
+      "id": "agent_repo",
+      "label": "GuruAgentRepositoryImpl",
+      "kind": "repository",
+      "area": "Agents",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/GuruAgentRepositoryImpl.kt",
+      "lines": "66-80,120-177,278-314,378-430",
+      "summary": "Persists local/synced/bundled agent definitions and versions; grantable tools are sourced from ToolRegistry."
+    },
+    {
+      "id": "agent_runtime",
+      "label": "AgentRuntime",
+      "kind": "runtime",
+      "area": "Agents",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRuntime.kt",
+      "lines": "526-745,1433-1700,2315-2675,2757-2898",
+      "summary": "Spawns model-driven runs, builds prompts, enforces tool grants through ToolDispatcher, checkpoints and resumes."
+    },
+    {
+      "id": "agent_memory",
+      "label": "AgentMemoryService",
+      "kind": "service",
+      "area": "Agents",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentMemoryService.kt",
+      "lines": "32-145,164-216",
+      "summary": "Applies agent read/write memory scope over BrainService and records retrieved candidates as run context."
+    },
+    {
+      "id": "agent_ledger",
+      "label": "AgentRunLedger",
+      "kind": "event_ledger",
+      "area": "Agents",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRunLedger.kt",
+      "lines": "37-102,119-214",
+      "summary": "Transactional run/event/checkpoint history with protected snapshots and payloads."
+    },
+    {
+      "id": "delegation",
+      "label": "AgentDelegationService",
+      "kind": "coordinator",
+      "area": "Agents",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentDelegationService.kt",
+      "lines": "36-113,133-195",
+      "summary": "Resolves delegation facts from stored runs/agents, applies policy and starts a child run with narrowed tools."
+    },
+    {
+      "id": "supervisor",
+      "label": "AgentSupervisor",
+      "kind": "supervisor",
+      "area": "Agents",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentSupervisor.kt",
+      "lines": "58-58,213-279,286-397,454-530",
+      "summary": "Polls run-operation material, durably claims it and sends supervisory turns."
+    },
+    {
+      "id": "project_agent",
+      "label": "ProjectAgentRepositoryImpl",
+      "kind": "runtime",
+      "area": "Agents",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/ProjectAgentRepositoryImpl.kt",
+      "summary": "Project-scoped agent execution path; AgentRunLedger source states it shares the same ledger contract."
+    },
+    {
+      "id": "agent_run_store",
+      "label": "Room agent run/event/checkpoint tables",
+      "kind": "storage",
+      "area": "Agents",
+      "path": "GURUbeta-FULL/core/database",
+      "summary": "Durable run state, event sequence, checkpoint and parent-run relationships."
+    },
+    {
+      "id": "skill_library_exec",
+      "label": "SkillLibraryToolExecutor",
+      "kind": "executor",
+      "area": "Skills",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SkillLibraryToolExecutor.kt",
+      "lines": "29-48,214-267,279-391",
+      "summary": "Browse/search/get/install remote skills and create/update/enable/disable/delete local skills."
+    },
+    {
+      "id": "skill_authoring",
+      "label": "SkillAuthoring",
+      "kind": "validator",
+      "area": "Skills",
+      "path": "GURUbeta-FULL/portal/domain/src/main/java/com/unuslumen/app/domain/skills/SkillAuthoring.kt",
+      "lines": "26-95,118-139",
+      "summary": "Validates authored skill identity/body and every allowedTools name."
+    },
+    {
+      "id": "luxify_repo",
+      "label": "LuxifyRepositoryImpl",
+      "kind": "repository",
+      "area": "Skills",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/luxify/LuxifyRepositoryImpl.kt",
+      "lines": "22-76,79-125,133-166",
+      "summary": "Combines bundled scanner results with Room rows and persists user/synced/dynamic skills."
+    },
+    {
+      "id": "luxify_scanner",
+      "label": "LuxifyScanner",
+      "kind": "loader",
+      "area": "Skills",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/luxify/LuxifyScanner.kt",
+      "lines": "13-63",
+      "summary": "Loads bundled skill assets and user-created rows."
+    },
+    {
+      "id": "luxify_parser",
+      "label": "LuxifyParser",
+      "kind": "parser",
+      "area": "Skills",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/luxify/LuxifyParser.kt",
+      "lines": "16-40,116-153",
+      "summary": "Parses skill frontmatter and body text into name/description/trigger/tools/body."
+    },
+    {
+      "id": "luxify_registry",
+      "label": "LuxifyRegistry",
+      "kind": "registry",
+      "area": "Skills",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/luxify/LuxifyRegistry.kt",
+      "lines": "11-55",
+      "summary": "In-memory state flow of skills and enabled state."
+    },
+    {
+      "id": "luxify_tool_exec",
+      "label": "LuxifyToolExecutor",
+      "kind": "executor",
+      "area": "Skills",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/LuxifyToolExecutor.kt",
+      "lines": "11-58",
+      "summary": "searchSkills searches metadata; useSkill returns the complete body and allowedTools."
+    },
+    {
+      "id": "guru_luxify",
+      "label": "GuruLuxify.fullLuxifySection",
+      "kind": "prompt_helper",
+      "area": "Skills",
+      "path": "GURUbeta-FULL/portal/domain/src/main/java/com/unuslumen/app/domain/GuruLuxify.kt",
+      "lines": "8-53",
+      "summary": "Builds a system-prompt section listing active skills and directing useSkill/searchSkills; no caller was found in the source search."
+    },
+    {
+      "id": "llm_util",
+      "label": "LLMUtil",
+      "kind": "prompt_builder",
+      "area": "Skills",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/LLMUtil.kt",
+      "lines": "180-219",
+      "summary": "System prompt builders accept activeSkills parameters but the inspected builders only append server prompt/date/time."
+    },
+    {
+      "id": "skill_forge",
+      "label": "SkillForge",
+      "kind": "publisher_client",
+      "area": "Skills",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/skills/SkillForge.kt",
+      "lines": "61-177",
+      "summary": "Fetches skill manifest and per-slug payloads over TorEgress."
+    },
+    {
+      "id": "skill_sync",
+      "label": "SkillLibrarySyncWorker",
+      "kind": "sync_worker",
+      "area": "Skills",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/skills/SkillLibrarySyncWorker.kt",
+      "lines": "26-130",
+      "summary": "Applies newer publisher versions and retracts publisher-owned synced rows without deleting local user/dynamic skills."
+    },
+    {
+      "id": "skill_room_store",
+      "label": "Room Luxify rows",
+      "kind": "storage",
+      "area": "Skills",
+      "path": "GURUbeta-FULL/core/database/src/main/java/com/unuslumen/app/database/entity/LuxifyEntity.kt",
+      "summary": "Stores skill name, description, whenToUse, allowedTools, bodyMarkdown, source and enabled state."
+    },
+    {
+      "id": "brain_service",
+      "label": "BrainService",
+      "kind": "facade",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/brain/BrainService.kt",
+      "lines": "21-50,81-169,278-340",
+      "summary": "Kotlin domain facade; memory facts are written/searched through Cerebrum JNI, not a Kotlin duplicate store."
+    },
+    {
+      "id": "context_builder",
+      "label": "ContextBuilder",
+      "kind": "context_assembler",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/memory/ContextBuilder.kt",
+      "lines": "16-24,73-160,188-225",
+      "summary": "Builds a three-lane preamble: Cerebrum facts, Room messages, and Room tool_results."
+    },
+    {
+      "id": "room_context_store",
+      "label": "Room messages + tool_results",
+      "kind": "storage",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/core/database",
+      "summary": "Raw chat messages and tool results remain in Room; they are not the Cerebrum fact store."
+    },
+    {
+      "id": "brain_api",
+      "label": "CerebrumBrainApi",
+      "kind": "wire_adapter",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/brain/cerebrum/CerebrumBrainApi.kt",
+      "lines": "207-214,271-370,395-430",
+      "summary": "Serializes JSON frames, converts payload to hex, dispatches through CerebrumHost and maps results."
+    },
+    {
+      "id": "cerebrum_host",
+      "label": "CerebrumHost",
+      "kind": "jni_host",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/brain/cerebrum/CerebrumHost.kt",
+      "lines": "34-61,343-348",
+      "summary": "Loads libcerebrum_android.so and exposes query/curate/retrieve/search/graph/consolidate frame constants."
+    },
+    {
+      "id": "android_jni",
+      "label": "cerebrum-android JNI",
+      "kind": "native_bridge",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/cerebrum/cerebrum-android/src/lib.rs",
+      "lines": "34-37,244-266,391-467,516-666",
+      "summary": "Boots Rust brain, restores encrypted vault state, handles frames, and saves after successful mutations."
+    },
+    {
+      "id": "server_handler",
+      "label": "cerebrum-server handler",
+      "kind": "frame_router",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs",
+      "lines": "81-225,249-375,484-560,911-993,1229-1534,1576-1830",
+      "summary": "Implements query, curate, retrieve, search, graph traversal and consolidation frame handlers."
+    },
+    {
+      "id": "brain_state",
+      "label": "CerebrumState",
+      "kind": "runtime_state",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/state.rs",
+      "lines": "34-140",
+      "summary": "Owns context tree, graph views, query/dream/decay/episodic/event/prefetch/signature/DWM/lexical/embedding/policy/WAL/cache engines."
+    },
+    {
+      "id": "core_model",
+      "label": "cerebrum-core",
+      "kind": "protocol_model",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/cerebrum/cerebrum-core/src/lib.rs",
+      "lines": "196-355,428-592",
+      "summary": "Defines memory IDs/entries, curation/query types, graph edge types, events, episodes and binary frame types."
+    },
+    {
+      "id": "graph_store",
+      "label": "GraphStore",
+      "kind": "knowledge_graph",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/cerebrum/cerebrum-graph/src/lib.rs",
+      "lines": "843-884,1027-1085",
+      "summary": "Four graph views over one MemoryId space: semantic, temporal, causal and entity; has planner/traversal."
+    },
+    {
+      "id": "curate_engine",
+      "label": "cerebrum-curate",
+      "kind": "curation_engine",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/cerebrum/cerebrum-curate/src/lib.rs",
+      "lines": "21-108,143-275,424-645,752-820",
+      "summary": "Context tree, atomic curation operations, lifecycle and cross-reference management."
+    },
+    {
+      "id": "query_engine",
+      "label": "cerebrum-query",
+      "kind": "retrieval_engine",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/cerebrum/cerebrum-query/src/lib.rs",
+      "lines": "20-43,79-208,212-460",
+      "summary": "Query classification, routing, tiered retrieval and query plan execution."
+    },
+    {
+      "id": "event_store",
+      "label": "cerebrum-events",
+      "kind": "event_store",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/cerebrum/cerebrum-events/src/lib.rs",
+      "lines": "46-157,284-330",
+      "summary": "Append-only memory event history, replay/revisions and enrichment."
+    },
+    {
+      "id": "decay_engine",
+      "label": "cerebrum-decay",
+      "kind": "memory_lifecycle",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/cerebrum/cerebrum-decay/src/lib.rs",
+      "lines": "20-71,103-253",
+      "summary": "Buffer/episodic/semantic memory layers, strengthening, decay, promotion and archive."
+    },
+    {
+      "id": "dream_engine",
+      "label": "cerebrum-dream",
+      "kind": "consolidator",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/cerebrum/cerebrum-dream/src/lib.rs",
+      "lines": "35-167,253-402",
+      "summary": "Merge, prune, deduplicate and semantic-upgrade operations over dream memory snapshots."
+    },
+    {
+      "id": "embedding_engine",
+      "label": "EmbeddingEngine",
+      "kind": "embedding_index",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/cerebrum/cerebrum-embeddings/src/lib.rs",
+      "lines": "308-401,540-658",
+      "summary": "TF-IDF-style embedding state/search engine exists in CerebrumState; not used by the SEARCH frame handler inspected."
+    },
+    {
+      "id": "persistence",
+      "label": "CerebrumPersistence",
+      "kind": "persistence",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/persistence.rs",
+      "lines": "49-88,118-174,885-1018",
+      "summary": "Serializes/restores subsystem records as versioned vault records."
+    },
+    {
+      "id": "vault",
+      "label": "EncryptedVault / VaultSession",
+      "kind": "encrypted_storage",
+      "area": "Cerebrum",
+      "path": "GURUbeta-FULL/cerebrum/cerebrum-crypto/src/vault.rs",
+      "lines": "1-18,61-130",
+      "summary": "File-level encrypted record IO and key-owning vault session."
+    },
+    {
+      "id": "factory_cli",
+      "label": "factory CLI",
+      "kind": "developer_tooling",
+      "area": "Factory",
+      "path": "factory/src/cli/main.ts",
+      "lines": "7-23,148-215",
+      "summary": "Wires emulator/device commands, journeys, bundle replay, repair and fix commands."
+    },
+    {
+      "id": "journey_runner",
+      "label": "runJourney",
+      "kind": "test_runner",
+      "area": "Factory",
+      "path": "factory/src/journeys/runner.ts",
+      "lines": "11-46,64-190,261-335",
+      "summary": "Executes scripted Android journeys and captures crashes/assertion failures into repro bundles."
+    },
+    {
+      "id": "repair_lane",
+      "label": "prepareRepair / verifyFix",
+      "kind": "repair_gate",
+      "area": "Factory",
+      "path": "factory/src/lanes/repair.ts",
+      "lines": "100-183,210-262",
+      "summary": "Requires a recorded failure to reproduce before code changes; verifies the exact failure disappears after fix."
+    },
+    {
+      "id": "fixer",
+      "label": "fixer propose/apply",
+      "kind": "code_agent",
+      "area": "Factory",
+      "path": "factory/src/agents/fixer.ts",
+      "lines": "68-156,164-219,222-358",
+      "summary": "Asks a model for whole-file edits only in stack-mapped/imported files, journals originals, runs Gradle tests and restores on failure."
+    }
+  ],
+  "edges": [
+    {
+      "id": "e001",
+      "source": "app_boot",
+      "target": "tool_registration",
+      "relation": "registers_at_boot",
+      "evidence": {
+        "path": "GURUbeta-FULL/app/src/main/java/com/unuslumen/app/guru/GuruApplication.kt",
+        "lines": "165-169",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e002",
+      "source": "tool_registration",
+      "target": "generated_registrations",
+      "relation": "iterates_registration_list",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolRegistration.kt",
+        "lines": "115-125,129-155",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e003",
+      "source": "tool_registration",
+      "target": "tool_registry",
+      "relation": "registers_definitions_and_executors",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolRegistration.kt",
+        "lines": "118-125",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e004",
+      "source": "ai_repo",
+      "target": "tool_registry",
+      "relation": "reads_builtin_definitions",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/repository/AiRepositoryImpl.kt",
+        "lines": "1090-1095",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e005",
+      "source": "ai_repo",
+      "target": "guru_manager",
+      "relation": "merges_dynamic_tool_descriptors",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/repository/AiRepositoryImpl.kt",
+        "lines": "1096-1118",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e006",
+      "source": "ai_repo",
+      "target": "tool_dispatcher",
+      "relation": "dispatches_builtin_calls_through",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/repository/AiRepositoryImpl.kt",
+        "lines": "1883-1890",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e007",
+      "source": "ai_repo",
+      "target": "guru_manager",
+      "relation": "direct_dynamic_execution_path_no_dispatcher",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/repository/AiRepositoryImpl.kt",
+        "lines": "1854-1872",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e008",
+      "source": "guru_manager",
+      "target": "tool_repo",
+      "relation": "loads_approved_definitions_and_tool_by_name",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/GuruToolRegistryManager.kt",
+        "lines": "39-70",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e009",
+      "source": "meta_executor",
+      "target": "tool_repo",
+      "relation": "validates_then_defines_or_updates",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/MetaToolExecutor.kt",
+        "lines": "34-54,79-115",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e010",
+      "source": "tool_repo",
+      "target": "dynamic_executor",
+      "relation": "executes_saved_tool",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/GuruToolRepositoryImpl.kt",
+        "lines": "143-158",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e011",
+      "source": "tool_repo",
+      "target": "tool_impl",
+      "relation": "serializes_implementation_variants",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/GuruToolRepositoryImpl.kt",
+        "lines": "304-339",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e012",
+      "source": "dynamic_executor",
+      "target": "tool_registry",
+      "relation": "composition_resolves_builtin_first",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/DynamicToolExecutor.kt",
+        "lines": "231-250",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e013",
+      "source": "dynamic_executor",
+      "target": "tool_repo",
+      "relation": "composition_falls_back_to_stored_tool",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/DynamicToolExecutor.kt",
+        "lines": "250-270",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e014",
+      "source": "dynamic_executor",
+      "target": "tool_chain",
+      "relation": "checks_nested_composition_cycles_and_depth",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/DynamicToolExecutor.kt",
+        "lines": "139-151,266-270",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e015",
+      "source": "dynamic_executor",
+      "target": "tool_impl",
+      "relation": "executes_composition_shell_or_webhook",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/gurutools/DynamicToolExecutor.kt",
+        "lines": "112-115,292-350,398-438",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e016",
+      "source": "tool_dispatcher",
+      "target": "tool_registry",
+      "relation": "resolves_tool_and_executor",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolDispatcher.kt",
+        "lines": "136-185,287-302",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e017",
+      "source": "tool_dispatcher",
+      "target": "tool_registry",
+      "relation": "permission_repair_and_security_checks",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/registry/ToolDispatcher.kt",
+        "lines": "136-236",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e018",
+      "source": "agent_authoring",
+      "target": "agent_repo",
+      "relation": "creates_and_edits_agent_definitions",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/AgentAuthoringToolExecutor.kt",
+        "lines": "101-176,178-259",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e019",
+      "source": "agent_repo",
+      "target": "agent_definition",
+      "relation": "persists_grants_configuration_and_versions",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/GuruAgentRepositoryImpl.kt",
+        "lines": "120-177,278-314",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e020",
+      "source": "agent_runtime",
+      "target": "agent_repo",
+      "relation": "resolves_agent_and_run_definition",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRuntime.kt",
+        "lines": "526-643,1126-1128",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e021",
+      "source": "agent_runtime",
+      "target": "agent_memory",
+      "relation": "searches_scoped_memory_before_first_model_turn",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRuntime.kt",
+        "lines": "638-671",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e022",
+      "source": "agent_memory",
+      "target": "brain_service",
+      "relation": "searches_and_writes_agent_attributed_facts",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentMemoryService.kt",
+        "lines": "72-145,164-187",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e023",
+      "source": "agent_runtime",
+      "target": "tool_dispatcher",
+      "relation": "prepares_and_executes_run_tool_calls",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRuntime.kt",
+        "lines": "2472-2518,2587-2603",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e024",
+      "source": "agent_runtime",
+      "target": "tool_registry",
+      "relation": "derives_agent_tool_allowlist_from_registry",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRuntime.kt",
+        "lines": "2757-2787,2797-2898",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e025",
+      "source": "agent_runtime",
+      "target": "agent_ledger",
+      "relation": "records_run_events_and_checkpoints",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRuntime.kt",
+        "lines": "673-745,2472-2660",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e026",
+      "source": "agent_ledger",
+      "target": "agent_run_store",
+      "relation": "transactional_run_event_checkpoint_persistence",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRunLedger.kt",
+        "lines": "37-48,142-198,207-214",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e027",
+      "source": "delegation",
+      "target": "agent_runtime",
+      "relation": "starts_child_run_with_narrowed_tools",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentDelegationService.kt",
+        "lines": "78-120,133-152",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e028",
+      "source": "supervisor",
+      "target": "ai_repo",
+      "relation": "acts_on_run_events_via_supervisory_conversation",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentSupervisor.kt",
+        "lines": "213-279,454-497",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e029",
+      "source": "project_agent",
+      "target": "agent_ledger",
+      "relation": "shares_same_run_ledger_contract",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRunLedger.kt",
+        "lines": "20-24",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e030",
+      "source": "agent_definition",
+      "target": "agent_runtime",
+      "relation": "skill_ids_saved_but_runtime_capabilities_are_empty",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/AgentRuntime.kt",
+        "lines": "2757-2787",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e031",
+      "source": "agent_definition",
+      "target": "tool_registry",
+      "relation": "declared_agent_tools_are_resolved_against_registry",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/agents/GuruAgentRepositoryImpl.kt",
+        "lines": "66-80",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e032",
+      "source": "skill_library_exec",
+      "target": "skill_authoring",
+      "relation": "validates_authored_skill_and_allowed_tools",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SkillLibraryToolExecutor.kt",
+        "lines": "214-239",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e033",
+      "source": "skill_authoring",
+      "target": "tool_registration",
+      "relation": "allowed_tools_checked_against_registered_definitions",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SkillLibraryToolExecutor.kt",
+        "lines": "219-229",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e034",
+      "source": "skill_library_exec",
+      "target": "luxify_repo",
+      "relation": "creates_updates_and_installs_skills",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SkillLibraryToolExecutor.kt",
+        "lines": "214-267,279-383",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e035",
+      "source": "skill_library_exec",
+      "target": "skill_forge",
+      "relation": "fetches_publisher_skill_payload",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SkillLibraryToolExecutor.kt",
+        "lines": "153-177,360-391",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e036",
+      "source": "skill_sync",
+      "target": "skill_forge",
+      "relation": "fetches_manifest_and_skill_versions",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/skills/SkillLibrarySyncWorker.kt",
+        "lines": "51-95,109-130",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e037",
+      "source": "skill_sync",
+      "target": "luxify_repo",
+      "relation": "installs_synced_rows_and_withdraws_retracted_rows",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/skills/SkillLibrarySyncWorker.kt",
+        "lines": "81-130",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e038",
+      "source": "luxify_repo",
+      "target": "luxify_scanner",
+      "relation": "loads_bundled_and_user_skill_sources",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/luxify/LuxifyRepositoryImpl.kt",
+        "lines": "28-47,50-58",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e039",
+      "source": "luxify_scanner",
+      "target": "luxify_parser",
+      "relation": "parses_bundled_skill_asset_content",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/luxify/LuxifyScanner.kt",
+        "lines": "18-45",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e040",
+      "source": "luxify_parser",
+      "target": "luxify_registry",
+      "relation": "parses_metadata_into_skill_records",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/luxify/LuxifyParser.kt",
+        "lines": "20-39",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e041",
+      "source": "luxify_repo",
+      "target": "skill_room_store",
+      "relation": "persists_user_and_synced_skill_rows",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/luxify/LuxifyRepositoryImpl.kt",
+        "lines": "60-76,133-165",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e042",
+      "source": "luxify_tool_exec",
+      "target": "luxify_repo",
+      "relation": "searches_skills_and_loads_skill_body",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/LuxifyToolExecutor.kt",
+        "lines": "17-36,39-57",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e043",
+      "source": "guru_luxify",
+      "target": "luxify_registry",
+      "relation": "builds_prompt_section_from_active_skills",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/domain/src/main/java/com/unuslumen/app/domain/GuruLuxify.kt",
+        "lines": "10-52",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e044",
+      "source": "llm_util",
+      "target": "guru_luxify",
+      "relation": "NO_CALL_SITE_FOUND_ACTIVE_SKILLS_ARGUMENT_UNUSED",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/LLMUtil.kt",
+        "lines": "180-219",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e045",
+      "source": "context_builder",
+      "target": "brain_service",
+      "relation": "loads_fact_lane_from_cerebrum",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/memory/ContextBuilder.kt",
+        "lines": "16-24,73-104,139-160",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e046",
+      "source": "context_builder",
+      "target": "room_context_store",
+      "relation": "loads_message_and_tool_result_lanes_from_room",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/memory/ContextBuilder.kt",
+        "lines": "16-24,79-114",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e047",
+      "source": "brain_service",
+      "target": "brain_api",
+      "relation": "writes_and_reads_memory_via_cerebrum_api",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/brain/BrainService.kt",
+        "lines": "81-169,278-340",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e048",
+      "source": "brain_api",
+      "target": "cerebrum_host",
+      "relation": "encodes_frame_payload_then_calls_executeFrame",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/brain/cerebrum/CerebrumBrainApi.kt",
+        "lines": "207-214",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e049",
+      "source": "cerebrum_host",
+      "target": "android_jni",
+      "relation": "loads_native_library_and_declares_jni_entrypoints",
+      "evidence": {
+        "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/brain/cerebrum/CerebrumHost.kt",
+        "lines": "34-61,343-348",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e050",
+      "source": "android_jni",
+      "target": "server_handler",
+      "relation": "dispatches_frames_to_handle_frame",
+      "evidence": {
+        "path": "GURUbeta-FULL/cerebrum/cerebrum-android/src/lib.rs",
+        "lines": "34-37,244-266,617-666",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e051",
+      "source": "server_handler",
+      "target": "brain_state",
+      "relation": "routes_queries_mutations_and_consolidation_over_shared_state",
+      "evidence": {
+        "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs",
+        "lines": "81-112,128-225,249-375,1576-1610",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e052",
+      "source": "brain_state",
+      "target": "core_model",
+      "relation": "instantiates_protocol_subsystems_using_core_types",
+      "evidence": {
+        "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/state.rs",
+        "lines": "15-28,34-140",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e053",
+      "source": "brain_state",
+      "target": "graph_store",
+      "relation": "owns_four_graph_views_and_graph_planner",
+      "evidence": {
+        "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/state.rs",
+        "lines": "23-28,34-140",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e054",
+      "source": "server_handler",
+      "target": "curate_engine",
+      "relation": "curate_frame_executes_atomic_context_tree_mutations",
+      "evidence": {
+        "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs",
+        "lines": "249-375",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e055",
+      "source": "server_handler",
+      "target": "event_store",
+      "relation": "curation_add_pipeline_appends_immutable_memory_events",
+      "evidence": {
+        "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs",
+        "lines": "484-560",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e056",
+      "source": "server_handler",
+      "target": "graph_store",
+      "relation": "curation_pipeline_builds_semantic_and_entity_edges",
+      "evidence": {
+        "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs",
+        "lines": "911-993",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e057",
+      "source": "server_handler",
+      "target": "query_engine",
+      "relation": "query_frame_classifies_and_executes_query_plan",
+      "evidence": {
+        "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs",
+        "lines": "128-225",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e058",
+      "source": "server_handler",
+      "target": "graph_store",
+      "relation": "query_frame_retrieves_graph_neighbours; graph_traverse_uses_planner",
+      "evidence": {
+        "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs",
+        "lines": "128-225,1533-1554",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e059",
+      "source": "server_handler",
+      "target": "decay_engine",
+      "relation": "search_hits_strengthen_access; consolidate_runs_decay",
+      "evidence": {
+        "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs",
+        "lines": "1371-1532,1576-1590",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e060",
+      "source": "server_handler",
+      "target": "dream_engine",
+      "relation": "consolidation_rebuilds_dream_snapshot_and_applies_merge_dedup",
+      "evidence": {
+        "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs",
+        "lines": "1576-1830",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e061",
+      "source": "brain_state",
+      "target": "embedding_engine",
+      "relation": "owns_embedding_engine_for_query_subsystem",
+      "evidence": {
+        "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/state.rs",
+        "lines": "34-85",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e062",
+      "source": "server_handler",
+      "target": "embedding_engine",
+      "relation": "SEARCH handler does not call embedding engine; BM25 is primary and signatures only boost lexical hits",
+      "evidence": {
+        "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/handler.rs",
+        "lines": "1371-1532",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e063",
+      "source": "android_jni",
+      "target": "persistence",
+      "relation": "restores_vault_state_and_saves_after_mutations",
+      "evidence": {
+        "path": "GURUbeta-FULL/cerebrum/cerebrum-android/src/lib.rs",
+        "lines": "34-37,391-467,660-666",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e064",
+      "source": "persistence",
+      "target": "vault",
+      "relation": "writes_and_restores_subsystem_records_through_encrypted_vault",
+      "evidence": {
+        "path": "GURUbeta-FULL/cerebrum/cerebrum-server/src/persistence.rs",
+        "lines": "74-174,302-390",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e065",
+      "source": "graph_store",
+      "target": "graph_store",
+      "relation": "contains_semantic_temporal_causal_entity_views",
+      "evidence": {
+        "path": "GURUbeta-FULL/cerebrum/cerebrum-graph/src/lib.rs",
+        "lines": "843-884,1027-1085",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e066",
+      "source": "factory_cli",
+      "target": "journey_runner",
+      "relation": "runs_device_journeys_and_writes_failure_bundles",
+      "evidence": {
+        "path": "factory/src/cli/main.ts",
+        "lines": "148-190",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e067",
+      "source": "factory_cli",
+      "target": "repair_lane",
+      "relation": "exposes_prepare_repair_and_verify_commands",
+      "evidence": {
+        "path": "factory/src/cli/main.ts",
+        "lines": "12-15,201-215",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e068",
+      "source": "journey_runner",
+      "target": "repair_lane",
+      "relation": "journey_failure_bundle_becomes_repair_input",
+      "evidence": {
+        "path": "factory/src/journeys/runner.ts",
+        "lines": "46-190",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e069",
+      "source": "repair_lane",
+      "target": "fixer",
+      "relation": "only_sends_fix_agent_after_failure_reproduces",
+      "evidence": {
+        "path": "factory/src/lanes/repair.ts",
+        "lines": "117-183,227-262",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    },
+    {
+      "id": "e070",
+      "source": "fixer",
+      "target": "journey_runner",
+      "relation": "applied_fix_must_pass_gradle_tests_then_replay_verification",
+      "evidence": {
+        "path": "factory/src/agents/fixer.ts",
+        "lines": "222-358",
+        "commit": "366208c8799d39cd5ec3921dd85a3d418e93810b"
+      }
+    }
+  ]
+}
