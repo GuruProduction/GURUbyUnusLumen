@@ -1,0 +1,141 @@
+{
+  "source_snapshot": "f8da3932d52933b0ea5943205198ed1812a5bd05",
+  "kind": "static_toolset_inventory",
+  "batch": 6,
+  "sets": [
+    {
+      "set": "HttpToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/HttpToolDefinitions.kt",
+      "sha": "408afec086aaf98ef8ec879812eb99b91492a8da",
+      "definition_count": 8,
+      "names": [
+        "httpGet",
+        "httpPost",
+        "httpPut",
+        "httpDelete",
+        "httpPatch",
+        "httpHead",
+        "httpDownload",
+        "resolveDownloadUrl"
+      ],
+      "executor": "HttpToolExecutor"
+    },
+    {
+      "set": "DatabaseToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/DatabaseToolDefinitions.kt",
+      "sha": "b54f9e38539667f4e1bfc1df48515b1fdb804eb2",
+      "definition_count": 5,
+      "names": [
+        "sqlQuery",
+        "sqlExecute",
+        "sqlGetSchema",
+        "sqlListDatabases",
+        "queryContentProvider"
+      ],
+      "executor": "DatabaseToolExecutor"
+    },
+    {
+      "set": "HookToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/HookToolDefinitions.kt",
+      "sha": "aa22112d00c56a75ea2a7c2e7e312b1e08eac445",
+      "definition_count": 7,
+      "names": [
+        "createHook",
+        "listHooks",
+        "getHook",
+        "deleteHook",
+        "enableHook",
+        "disableHook",
+        "triggerHook"
+      ],
+      "executor": "HookToolExecutor"
+    },
+    {
+      "set": "AutomationToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/AutomationToolDefinitions.kt",
+      "sha": "8487e1d78889fb6d23bad009ee8cae4bca082447",
+      "definition_count": 7,
+      "names": [
+        "createAutomation",
+        "runAutomation",
+        "listAutomations",
+        "getAutomation",
+        "deleteAutomation",
+        "enableAutomation",
+        "disableAutomation"
+      ],
+      "executor": "AutomationToolExecutor"
+    },
+    {
+      "set": "ModuleToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/ModuleToolDefinitions.kt",
+      "sha": "af932fe2160a68f734cb3f7f8b85a96092eb00de",
+      "definition_count": 14,
+      "names": [
+        "createModule",
+        "listModules",
+        "getModule",
+        "renameModule",
+        "saveModuleComposition",
+        "saveModuleData",
+        "getModuleData",
+        "getModuleRevisions",
+        "rollbackModule",
+        "registerModule",
+        "retireModule",
+        "deleteModule",
+        "setModuleIcon",
+        "reorderTiles"
+      ],
+      "executor": "ModuleToolExecutor"
+    },
+    {
+      "set": "IconToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/IconToolDefinitions.kt",
+      "sha": "232610657b42bc96ea68e4a01d755c701d2b194e",
+      "definition_count": 4,
+      "names": [
+        "downloadIcon",
+        "importIconFromFile",
+        "listSavedIcons",
+        "deleteSavedIcon"
+      ],
+      "executor": "IconToolExecutor"
+    },
+    {
+      "set": "SkillLibraryToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/SkillLibraryToolDefinitions.kt",
+      "sha": "fe37643fd421fa4fdb4d1f9a5aa5fa4dda6c1c70",
+      "definition_count": 9,
+      "names": [
+        "browseSkillLibrary",
+        "searchSkillLibrary",
+        "getSkillFromLibrary",
+        "installSkillFromLibrary",
+        "listSkills",
+        "createSkill",
+        "updateSkill",
+        "enableSkill",
+        "disableSkill"
+      ],
+      "executor": "SkillLibraryToolExecutor"
+    },
+    {
+      "set": "WebViewBrowserToolDefinitions",
+      "path": "GURUbeta-FULL/portal/data/src/main/java/com/unuslumen/app/data/tools/WebViewBrowserToolDefinitions.kt",
+      "sha": "8dbe887c9b002c86c4b465763cdf4c94c987e81c",
+      "definition_count": 8,
+      "names": [
+        "webBrowserLoad",
+        "webBrowserContent",
+        "webBrowserScreenshot",
+        "webBrowserClick",
+        "webBrowserInput",
+        "webBrowserScroll",
+        "webBrowserConsole",
+        "webBrowserNetwork"
+      ],
+      "executor": "WebViewBrowserToolExecutor"
+    }
+  ]
+}
